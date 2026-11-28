@@ -171,11 +171,11 @@ function offerPage(sites) {
     <div class="calc">
       <label for="n">Noćenja mjesečno: <b id="nv">15</b></label>
       <input type="range" id="n" min="2" max="30" step="1" value="15">
-      <label for="c">Cijena noćenja: <b id="cv">45</b> €</label>
-      <input type="range" id="c" min="20" max="150" step="5" value="45">
+      <label for="c">Cijena noćenja: <b id="cv">90</b> KM</label>
+      <input type="range" id="c" min="40" max="300" step="10" value="90">
       <p style="margin:12px 0 2px;color:var(--muted)">Uz proviziju od oko 15 %, platforma uzme mjesečno oko:</p>
-      <div class="res" id="res">101 €</div>
-      <p style="margin:6px 0 0;color:var(--muted);font-size:14px">Ako samo četvrtina gostiju rezerviše direktno, ostaje vam oko <b id="save">25 €</b> mjesečno više.</p>
+      <div class="res" id="res">203 KM</div>
+      <p style="margin:6px 0 0;color:var(--muted);font-size:14px">Ako samo četvrtina gostiju rezerviše direktno, ostaje vam oko <b id="save">51 KM</b> mjesečno više.</p>
     </div>
   </section>
 
@@ -203,7 +203,7 @@ function offerPage(sites) {
 <script>
 (function(){var n=document.getElementById('n'),c=document.getElementById('c');
 function u(){var nn=+n.value,cc=+c.value,f=nn*cc*0.15;document.getElementById('nv').textContent=nn;document.getElementById('cv').textContent=cc;
-document.getElementById('res').textContent=Math.round(f)+' €';document.getElementById('save').textContent=Math.round(f/4)+' €';}
+document.getElementById('res').textContent=Math.round(f)+' KM';document.getElementById('save').textContent=Math.round(f/4)+' KM';}
 n.addEventListener('input',u);c.addEventListener('input',u);u();})();
 </script>
 </body>
