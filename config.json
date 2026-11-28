@@ -6,8 +6,9 @@
   "contactPhone": "",
   "baseUrl": "https://startiti-web.vercel.app",
   "pricing": {
-    "setup": "390 KM",
-    "monthly": "18 KM",
-    "firstMonthFree": true
+    "setup": "190 KM",
+    "monthly": "25 KM",
+    "pilotSlots": 3,
+    "pilotSetup": "0 KM"
   }
 }

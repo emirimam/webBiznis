@@ -1,0 +1,38 @@
+{
+  "slug": "primjer",
+  "name": "Apartman Solana",
+  "showcase": true,
+  "accent": "#2e7d86",
+  "city": "Tuzla",
+  "address": "Tuzla, centar",
+  "phone": "",
+  "lat": 44.5384,
+  "lon": 18.6789,
+  "maxGuests": 4,
+  "photoSet": 2,
+  "amenities": ["wifi", "ac", "kitchen", "washer", "balcony", "parking"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Svijetao apartman za dvoje do četvoro, pet minuta hoda od slanih jezera.",
+      "description": "Ovo je izmišljeni primjer koji pokazuje kako izgleda stranica koju pravimo za vlasnike apartmana. Vaša stranica ima vaše fotografije, vaš opis, vaš kalendar i vaš broj telefona.",
+      "location": "Lokacija, udaljenosti i karta se automatski računaju za adresu vašeg smještaja."
+    },
+    "en": {
+      "tagline": "A bright apartment for two to four, a five-minute walk from the salt lakes.",
+      "description": "This is a fictional example showing the kind of page we build for apartment owners. Your page has your photos, your description, your calendar and your phone number.",
+      "location": "Location, distances and the map are calculated automatically for your property's address."
+    },
+    "de": {
+      "tagline": "Helles Apartment für zwei bis vier Personen, fünf Gehminuten von den Salzseen.",
+      "description": "Dies ist ein erfundenes Beispiel, das zeigt, welche Seite wir für Vermieter erstellen. Ihre Seite hat Ihre Fotos, Ihre Beschreibung, Ihren Kalender und Ihre Telefonnummer.",
+      "location": "Lage, Entfernungen und Karte werden automatisch für die Adresse Ihrer Unterkunft berechnet."
+    }
+  },
+  "highlights": {
+    "bs": ["Pet minuta do Panonskih jezera", "Domaćin odgovara na WhatsApp", "Samostalan ulazak"],
+    "en": ["Five minutes to the Pannonian lakes", "Host replies on WhatsApp", "Self check-in"],
+    "de": ["Fünf Minuten zu den Pannonischen Seen", "Gastgeber antwortet per WhatsApp", "Selbst-Check-in"]
+  }
+}
