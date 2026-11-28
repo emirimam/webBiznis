@@ -1,0 +1,37 @@
+{
+  "slug": "stan-na-dan-tuzla",
+  "name": "Stan na dan Tuzla",
+  "demo": true,
+  "accent": "#2c6e7a",
+  "city": "Tuzla",
+  "address": "Srpska varoš 2, Tuzla",
+  "phone": "+387 60 31 33 110",
+  "lat": 44.5379372,
+  "lon": 18.6843368,
+  "maxGuests": 4,
+  "amenities": ["garage", "lift", "accessible", "wifi", "kitchen", "family"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Moderan stan s garažom, minutu hoda od slanih jezera.",
+      "description": "Uredan i opremljen stan u mirnom dijelu grada, s mjestom u podzemnoj garaži i liftom. Pristup je prilagođen i gostima u invalidskim kolicima.",
+      "location": "Panonska jezera su na minutu hoda, centar grada na pet minuta, a restorani su odmah u blizini."
+    },
+    "en": {
+      "tagline": "Modern apartment with a garage, one minute's walk from the salt lakes.",
+      "description": "A tidy, well-equipped apartment in a quiet part of town, with an underground parking space and a lift. Access is suitable for wheelchair users.",
+      "location": "The Pannonian lakes are a minute away on foot, the centre five minutes, with restaurants close by."
+    },
+    "de": {
+      "tagline": "Moderne Wohnung mit Garage, eine Gehminute von den Salzseen.",
+      "description": "Gepflegte, gut ausgestattete Wohnung in ruhiger Lage, mit Tiefgaragenplatz und Aufzug. Rollstuhlgerecht zugänglich.",
+      "location": "Die Pannonischen Seen sind eine Gehminute entfernt, das Zentrum fünf Minuten, Restaurants gleich in der Nähe."
+    }
+  },
+  "highlights": {
+    "bs": ["Minuta do Panonskih jezera", "Mjesto u podzemnoj garaži", "Lift i pristup za invalidska kolica"],
+    "en": ["One minute to the Pannonian lakes", "Underground parking space", "Lift and wheelchair access"],
+    "de": ["Eine Minute zu den Pannonischen Seen", "Tiefgaragenplatz", "Aufzug und barrierefreier Zugang"]
+  }
+}

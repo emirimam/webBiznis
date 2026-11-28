@@ -1,0 +1,37 @@
+{
+  "slug": "studio-banja",
+  "name": "Studio Apartman Banja",
+  "demo": true,
+  "accent": "#1f6f8b",
+  "city": "Tuzla",
+  "address": "Srpska varoš 5, Tuzla",
+  "phone": "+387 63 039 891",
+  "lat": 44.5376506,
+  "lon": 18.6840461,
+  "maxGuests": 3,
+  "amenities": ["garage", "kitchen", "wifi", "ac"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Studio apartman pedesetak metara od Panonike.",
+      "description": "Kompaktan i potpuno opremljen studio za par ili pojedince. Kuhinja ima sve za pripremu obroka, a auto ostaje u podzemnoj garaži zgrade.",
+      "location": "Do Panonskih jezera je par minuta hoda, a do centra grada oko pet minuta."
+    },
+    "en": {
+      "tagline": "Studio apartment about fifty metres from Pannonica.",
+      "description": "A compact, fully equipped studio for couples or solo travellers. The kitchen has everything you need to cook, and your car stays in the building's underground garage.",
+      "location": "The Pannonian lakes are a couple of minutes' walk away, the city centre about five."
+    },
+    "de": {
+      "tagline": "Studio-Apartment etwa fünfzig Meter von der Pannonica.",
+      "description": "Kompaktes, voll ausgestattetes Studio für Paare oder Alleinreisende. Die Küche hat alles zum Kochen, das Auto steht in der Tiefgarage des Hauses.",
+      "location": "Die Pannonischen Seen sind zwei Gehminuten entfernt, das Zentrum etwa fünf."
+    }
+  },
+  "highlights": {
+    "bs": ["50 m do Panonike", "Podzemna garaža", "Centar na pet minuta"],
+    "en": ["50 m to Pannonica", "Underground garage", "Centre five minutes away"],
+    "de": ["50 m zur Pannonica", "Tiefgarage", "Zentrum in fünf Minuten"]
+  }
+}

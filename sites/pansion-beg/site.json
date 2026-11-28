@@ -1,0 +1,37 @@
+{
+  "slug": "pansion-beg",
+  "name": "Pansion Beg",
+  "demo": true,
+  "accent": "#7a3e48",
+  "city": "Tuzla",
+  "address": "Bulevar 2. korpusa Armije BiH 8, Tuzla",
+  "phone": "+387 61 649 604",
+  "lat": 44.5333707,
+  "lon": 18.6812001,
+  "maxGuests": 6,
+  "amenities": ["garden", "playground", "terrace", "parking", "wifi", "ac", "family"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Prostran smještaj s baštom i dječijim igralištem, blizu centra Tuzle.",
+      "description": "Gosti nam se vraćaju iz godine u godinu, posebno porodice. Na raspolaganju su bašta, terasa za odmor i igralište za djecu, a parking je besplatan.",
+      "location": "Do Panonskih jezera ima oko jedanaest minuta hoda, a centar grada je tik iza njih."
+    },
+    "en": {
+      "tagline": "Spacious stay with a garden and a kids' playground near Tuzla centre.",
+      "description": "Guests, especially families, come back year after year. Enjoy the garden, a sun terrace and a playground for the children, with free parking.",
+      "location": "The Pannonian lakes are about an eleven-minute walk away, with the city centre just beyond."
+    },
+    "de": {
+      "tagline": "Geräumige Unterkunft mit Garten und Spielplatz nahe dem Zentrum von Tuzla.",
+      "description": "Viele Gäste, besonders Familien, kommen Jahr für Jahr wieder. Garten, Sonnenterrasse und Spielplatz für Kinder, kostenloser Parkplatz.",
+      "location": "Die Pannonischen Seen sind etwa elf Gehminuten entfernt, das Stadtzentrum gleich dahinter."
+    }
+  },
+  "highlights": {
+    "bs": ["Bašta i igralište za djecu", "Gosti se vraćaju svake godine", "Besplatan parking"],
+    "en": ["Garden and kids' playground", "Guests return every year", "Free parking"],
+    "de": ["Garten und Kinderspielplatz", "Gäste kommen jedes Jahr wieder", "Kostenloser Parkplatz"]
+  }
+}

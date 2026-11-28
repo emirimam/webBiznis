@@ -1,0 +1,37 @@
+{
+  "slug": "harmony",
+  "name": "Harmony Apartmani Tuzla",
+  "demo": true,
+  "accent": "#3f6f5a",
+  "city": "Tuzla",
+  "address": "Džafer mahala 21, Tuzla",
+  "phone": "+387 63 944 999",
+  "lat": 44.5402118,
+  "lon": 18.6711271,
+  "maxGuests": 3,
+  "amenities": ["parking", "ac", "heating", "kitchen", "towels", "wifi"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Novoizgrađeni moderni apartmani u centru Tuzle, s privatnim parkingom.",
+      "description": "Moderno uređeni i besprijekorno čisti apartmani s kvalitetnim krevetima, klimom i grijanjem. Kuhinja je potpuno opremljena, a za trećeg gosta postoji pomoćni ležaj.",
+      "location": "U centru grada, blizu Panonskih jezera, restorana i kafića. Sve je na nekoliko minuta hoda."
+    },
+    "en": {
+      "tagline": "Newly built modern apartments in Tuzla centre with private parking.",
+      "description": "Modern, spotless apartments with quality beds, air conditioning and heating. The kitchen is fully equipped, and an extra bed is available for a third guest.",
+      "location": "In the city centre near the Pannonian lakes, restaurants and cafés, all a few minutes' walk."
+    },
+    "de": {
+      "tagline": "Neu gebaute moderne Apartments im Zentrum von Tuzla mit Privatparkplatz.",
+      "description": "Modern eingerichtet und makellos sauber, mit guten Betten, Klimaanlage und Heizung. Voll ausgestattete Küche, Zustellbett für eine dritte Person.",
+      "location": "Im Stadtzentrum nahe den Pannonischen Seen, Restaurants und Cafés, alles in wenigen Gehminuten."
+    }
+  },
+  "highlights": {
+    "bs": ["Novogradnja, moderno uređeno", "Privatni parking", "Centar grada"],
+    "en": ["Newly built, modern interior", "Private parking", "City centre"],
+    "de": ["Neubau, modern eingerichtet", "Privatparkplatz", "Stadtzentrum"]
+  }
+}

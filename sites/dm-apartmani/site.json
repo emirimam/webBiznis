@@ -1,0 +1,37 @@
+{
+  "slug": "dm-apartmani",
+  "name": "DM Apartmani",
+  "demo": true,
+  "accent": "#6b4c9a",
+  "city": "Tuzla",
+  "address": "Kulina bana 11, Tuzla",
+  "phone": "+387 61 462 448",
+  "lat": 44.5377872,
+  "lon": 18.6832784,
+  "maxGuests": 4,
+  "amenities": ["wifi", "ac", "kitchen", "family"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Prostrani moderni apartmani između Panonskih jezera i Starog grada.",
+      "description": "Čisti i udobni apartmani po pristupačnoj cijeni, za vikend ili duži boravak. Domaćin je uvijek dostupan na telefon i rado pomaže oko svega.",
+      "location": "Panonska jezera su odmah tu, a do Trga slobode i Starog grada stižete za par minuta hoda."
+    },
+    "en": {
+      "tagline": "Spacious modern apartments between the Pannonian lakes and the Old Town.",
+      "description": "Clean, comfortable apartments at a fair price, for a weekend or a longer stay. Your host is always reachable by phone and happy to help.",
+      "location": "The Pannonian lakes are right there, and Freedom Square and the Old Town are a few minutes' walk."
+    },
+    "de": {
+      "tagline": "Geräumige moderne Apartments zwischen den Pannonischen Seen und der Altstadt.",
+      "description": "Saubere, komfortable Apartments zum fairen Preis, fürs Wochenende oder länger. Die Gastgeberin ist immer telefonisch erreichbar und hilft gern.",
+      "location": "Die Pannonischen Seen liegen direkt nebenan, Trg slobode und Altstadt sind wenige Gehminuten entfernt."
+    }
+  },
+  "highlights": {
+    "bs": ["Odmah uz Panonska jezera", "Par minuta do Starog grada", "Domaćin uvijek dostupan"],
+    "en": ["Right by the Pannonian lakes", "Minutes from the Old Town", "Host always reachable"],
+    "de": ["Direkt an den Pannonischen Seen", "Wenige Minuten zur Altstadt", "Gastgeberin immer erreichbar"]
+  }
+}

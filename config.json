@@ -1,0 +1,14 @@
+{
+  "brand": "StartITi Web",
+  "operator": "Udruženje mladih StartITi",
+  "operatorShort": "StartITi",
+  "contactName": "Emir Imamovic",
+  "contactEmail": "emirimamovice@gmail.com",
+  "contactPhone": "",
+  "baseUrl": "https://webbiznis.vercel.app",
+  "pricing": {
+    "setup": "199 €",
+    "monthly": "9 €",
+    "firstMonthFree": true
+  }
+}

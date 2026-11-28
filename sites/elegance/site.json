@@ -1,0 +1,37 @@
+{
+  "slug": "elegance",
+  "name": "Apartmani Elegance Tuzla",
+  "demo": true,
+  "accent": "#4b5d3a",
+  "city": "Tuzla",
+  "address": "Donji Mosnik 7, Tuzla",
+  "phone": "+387 61 944 061",
+  "lat": 44.5352913,
+  "lon": 18.6647313,
+  "maxGuests": 5,
+  "amenities": ["parking", "wifi", "ac", "balcony", "garden", "family"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Mirni i uredni apartmani u Mosniku, s parkingom ispred kuće.",
+      "description": "Udobno za porodice i putnike u prolazu, i za samo jednu noć. Apartmani imaju klimu, balkon i pogled na baštu, a domaćin je fleksibilan i za kasne dolaske.",
+      "location": "Tiho naselje udaljeno oko kilometar i po od Panonskih jezera, sa brzim izlazom prema centru."
+    },
+    "en": {
+      "tagline": "Quiet, tidy apartments in Mosnik with parking right outside.",
+      "description": "Comfortable for families and road-trippers, even for a single night. Air-conditioned apartments with a balcony and garden views, and a host who accommodates late arrivals.",
+      "location": "A quiet neighbourhood about 1.5 km from the Pannonian lakes, with quick access to the centre."
+    },
+    "de": {
+      "tagline": "Ruhige, gepflegte Apartments in Mosnik mit Parkplatz vor dem Haus.",
+      "description": "Komfortabel für Familien und Durchreisende, auch für nur eine Nacht. Klimatisierte Apartments mit Balkon und Gartenblick, späte Anreise nach Absprache.",
+      "location": "Ruhiges Viertel etwa 1,5 km von den Pannonischen Seen, schnell im Zentrum."
+    }
+  },
+  "highlights": {
+    "bs": ["Parking ispred apartmana", "Moguć boravak i za jednu noć", "Mirno naselje"],
+    "en": ["Parking in front", "Single-night stays welcome", "Quiet neighbourhood"],
+    "de": ["Parkplatz vor dem Haus", "Auch für eine Nacht", "Ruhige Lage"]
+  }
+}

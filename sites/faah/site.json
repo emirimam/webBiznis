@@ -1,0 +1,37 @@
+{
+  "slug": "faah",
+  "name": "Apartmani FAAH",
+  "demo": true,
+  "accent": "#2f6b4f",
+  "city": "Tuzla",
+  "address": "Safvet-bega Bašagića 102, Tuzla",
+  "phone": "+387 61 636 636",
+  "lat": 44.5430451,
+  "lon": 18.667993,
+  "maxGuests": 6,
+  "amenities": ["parking", "wifi", "kitchen", "washer", "terrace", "family"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Porodični apartmani na desetak minuta hoda od centra Tuzle.",
+      "description": "Mirno mjesto za porodice, poslovne goste i sve koji se vraćaju u Tuzlu. Apartmani imaju sve što treba za duži boravak: kuhinju, mašinu za veš i terasu, a parking je obezbijeđen.",
+      "location": "Do centra grada i Panonskih jezera stižete pješke, a prodavnice za svakodnevne potrebe su u blizini."
+    },
+    "en": {
+      "tagline": "Family apartments about ten minutes' walk from Tuzla city centre.",
+      "description": "A calm base for families, business travellers and returning guests. The apartments have everything for a longer stay: a kitchen, a washing machine and a terrace, with parking on site.",
+      "location": "The city centre and the Pannonian salt lakes are within walking distance, with shops for daily needs nearby."
+    },
+    "de": {
+      "tagline": "Familienapartments etwa zehn Gehminuten vom Zentrum von Tuzla.",
+      "description": "Ein ruhiger Ort für Familien, Geschäftsreisende und Stammgäste. Die Apartments bieten alles für einen längeren Aufenthalt: Küche, Waschmaschine und Terrasse, Parkplatz inklusive.",
+      "location": "Das Stadtzentrum und die Pannonischen Salzseen erreichen Sie zu Fuß, Geschäfte für den täglichen Bedarf sind in der Nähe."
+    }
+  },
+  "highlights": {
+    "bs": ["Desetak minuta hoda do centra", "Pogodno za porodice s djecom", "Parking za goste"],
+    "en": ["About ten minutes' walk to the centre", "Great for families with children", "Guest parking"],
+    "de": ["Etwa zehn Gehminuten ins Zentrum", "Ideal für Familien mit Kindern", "Gästeparkplatz"]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "karic-aerodrom",
+  "name": "Apartments Karić Aerodrom Tuzla",
+  "demo": true,
+  "accent": "#8a5a2b",
+  "city": "Dubrave Gornje",
+  "address": "Dubrave Gornje bb, kod Aerodroma Tuzla",
+  "phone": "+387 62 311 463",
+  "lat": 44.4714708,
+  "lon": 18.7131025,
+  "maxGuests": 4,
+  "amenities": ["shuttle", "parking", "wifi", "ac", "kitchen", "balcony", "garden"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Apartmani na korak od Međunarodnog aerodroma Tuzla.",
+      "description": "Savršeno za noć prije ranog leta ili odmah po dolasku. Apartmani su klimatizovani, imaju kuhinju i balkon ili terasu, a prevoz do aerodroma je moguć.",
+      "location": "Aerodrom je oko petnaest minuta hoda od apartmana, a do Tuzle se stiže za desetak minuta vožnje."
+    },
+    "en": {
+      "tagline": "Apartments a short walk from Tuzla International Airport.",
+      "description": "Perfect for the night before an early flight or right after you land. Air-conditioned apartments with a kitchen and a balcony or terrace, with airport transfer available.",
+      "location": "The airport is about fifteen minutes on foot, and Tuzla city is roughly ten minutes away by car."
+    },
+    "de": {
+      "tagline": "Apartments nur wenige Gehminuten vom Flughafen Tuzla.",
+      "description": "Ideal für die Nacht vor einem frühen Flug oder direkt nach der Landung. Klimatisierte Apartments mit Küche und Balkon oder Terrasse, Flughafentransfer möglich.",
+      "location": "Der Flughafen ist etwa fünfzehn Gehminuten entfernt, die Stadt Tuzla rund zehn Autominuten."
+    }
+  },
+  "highlights": {
+    "bs": ["Pješice do aerodroma", "Idealno za rane letove", "Besplatan parking"],
+    "en": ["Walking distance to the airport", "Ideal for early flights", "Free parking"],
+    "de": ["Flughafen zu Fuß erreichbar", "Ideal für frühe Flüge", "Kostenloser Parkplatz"]
+  }
+}

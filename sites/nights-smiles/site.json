@@ -1,0 +1,37 @@
+{
+  "slug": "nights-smiles",
+  "name": "Nights & Smiles Tuzla",
+  "demo": true,
+  "accent": "#3b4f8a",
+  "city": "Tuzla",
+  "address": "Smart Building, Slatina, Tuzla",
+  "phone": "+387 61 193 783",
+  "lat": 44.5406716,
+  "lon": 18.6695375,
+  "maxGuests": 4,
+  "amenities": ["view", "parking", "wifi", "ac", "kitchen", "lift"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Moderni apartmani u Slatini, s pogledom na Tuzlu s visokih spratova.",
+      "description": "Više uređenih jedinica u istoj zgradi, idealno za parove i poslovna putovanja. Klima, brzi internet i parking su uključeni, a check-in je fleksibilan.",
+      "location": "Slatina je mirna, a do centra i Panonskih jezera ima oko petnaest minuta laganog hoda."
+    },
+    "en": {
+      "tagline": "Modern apartments in Slatina with city views from the upper floors.",
+      "description": "Several well-designed units in one building, ideal for couples and business trips. Air conditioning, fast WiFi and parking are included, with flexible check-in.",
+      "location": "Slatina is quiet, and the centre and the Pannonian lakes are about a fifteen-minute stroll away."
+    },
+    "de": {
+      "tagline": "Moderne Apartments in Slatina mit Stadtblick aus den oberen Etagen.",
+      "description": "Mehrere gepflegte Einheiten in einem Gebäude, ideal für Paare und Geschäftsreisen. Klimaanlage, schnelles WLAN und Parkplatz inklusive, flexibler Check-in.",
+      "location": "Slatina ist ruhig, Zentrum und Pannonische Seen erreichen Sie in etwa fünfzehn Minuten zu Fuß."
+    }
+  },
+  "highlights": {
+    "bs": ["Pogled na grad s visokog sprata", "Fleksibilan check-in", "Više jedinica u istoj zgradi"],
+    "en": ["City view from a high floor", "Flexible check-in", "Several units in one building"],
+    "de": ["Stadtblick aus hoher Etage", "Flexibler Check-in", "Mehrere Einheiten im selben Haus"]
+  }
+}

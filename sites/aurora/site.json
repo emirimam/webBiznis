@@ -1,0 +1,37 @@
+{
+  "slug": "aurora",
+  "name": "Apartmani Aurora Tuzla",
+  "demo": true,
+  "accent": "#b0573a",
+  "city": "Tuzla",
+  "address": "Trg Stara tržnica 2, Tuzla",
+  "phone": "+387 66 749 844",
+  "lat": 44.5375016,
+  "lon": 18.675689,
+  "maxGuests": 4,
+  "amenities": ["ac", "kitchen", "balcony", "towels", "wifi"],
+  "ical": [],
+  "photos": [],
+  "text": {
+    "bs": {
+      "tagline": "Prostrani apartmani u samom srcu Tuzle, uz historijsku jezgru.",
+      "description": "Sve je na dohvat ruke: kuhinja potpuno opremljena, peškiri i toaletni pribor spremni, klima radi besprijekorno. Prijava je jednostavna, a domaćin brzo odgovara.",
+      "location": "Na Trgu Stara tržnica, par koraka od Starog grada. U blizini su gradski parking i besplatna parking mjesta."
+    },
+    "en": {
+      "tagline": "Spacious apartments in the very heart of Tuzla, next to the historic centre.",
+      "description": "Everything within reach: a fully equipped kitchen, towels and toiletries ready, reliable air conditioning. Check-in is easy and the host replies fast.",
+      "location": "On Stara tržnica square, steps from the Old Town. Paid city parking and free parking spaces are nearby."
+    },
+    "de": {
+      "tagline": "Geräumige Apartments mitten in Tuzla, direkt an der Altstadt.",
+      "description": "Alles griffbereit: voll ausgestattete Küche, Handtücher und Pflegeartikel, zuverlässige Klimaanlage. Einfacher Check-in, schnelle Antworten.",
+      "location": "Am Platz Stara tržnica, wenige Schritte von der Altstadt. Städtische und kostenlose Parkplätze in der Nähe."
+    }
+  },
+  "highlights": {
+    "bs": ["Centar grada, sve pješice", "Balkon s pogledom", "Jednostavna prijava"],
+    "en": ["City centre, everything on foot", "Balcony with a view", "Easy check-in"],
+    "de": ["Stadtzentrum, alles zu Fuß", "Balkon mit Aussicht", "Einfacher Check-in"]
+  }
+}
