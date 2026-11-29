@@ -34,14 +34,14 @@ function km(a, b) {
   return 2 * R * Math.asin(Math.sqrt(h));
 }
 
-const HEAD = (title, desc, extra = "") => `<!doctype html>
+const HEAD = (title, desc, extra = "", index = false) => `<!doctype html>
 <html lang="bs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="${index ? "index, follow, max-image-preview:large" : "noindex, nofollow"}">
 <meta name="theme-color" content="#12343b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +55,35 @@ function photosFor(site, idx) {
   const i = site.photoSet ?? idx;
   const ids = [LIVING[i % LIVING.length], BED[i % BED.length], KITCHEN[i % KITCHEN.length], LIVING[(i + 3) % LIVING.length], BED[(i + 4) % BED.length]];
   return ids.map((id, n) => ({ thumb: px(id, n === 0 ? 1400 : 700), full: px(id, 1800), hero: px(id, 2200) }));
+}
+
+
+// SEO for live client sites: canonical, hreflang, Open Graph and schema.org.
+function siteUrl(site) {
+  return site.domain ? `https://${site.domain}/` : `${cfg.baseUrl}/${site.slug}`;
+}
+function seoHead(site, photos) {
+  const url = siteUrl(site);
+  const img = photos[0]?.hero || photos[0]?.full || "";
+  const abs = (u) => (/^https?:/.test(u) ? u : `${site.domain ? `https://${site.domain}` : cfg.baseUrl}${u}`);
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    name: site.name,
+    ...(site.alternateNames?.length ? { alternateName: site.alternateNames } : {}),
+    url,
+    description: site.text.bs.tagline,
+    image: photos.slice(0, 5).map((p) => abs(p.full)),
+    ...(site.phone ? { telephone: "+" + digits(site.phone) } : {}),
+    address: { "@type": "PostalAddress", streetAddress: site.address, addressLocality: site.city, addressCountry: "BA" },
+    geo: { "@type": "GeoCoordinates", latitude: site.lat, longitude: site.lon },
+    amenityFeature: (site.amenities || []).map((a) => ({ "@type": "LocationFeatureSpecification", name: a, value: true })),
+    ...(site.links?.length ? { sameAs: site.links } : {})
+  };
+  return `<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="bs" href="${url}?lang=bs"><link rel="alternate" hreflang="en" href="${url}?lang=en"><link rel="alternate" hreflang="de" href="${url}?lang=de"><link rel="alternate" hreflang="x-default" href="${url}">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(site.name)}"><meta property="og:description" content="${esc(site.text.bs.tagline)}"><meta property="og:url" content="${url}">${img ? `<meta property="og:image" content="${esc(abs(img))}">` : ""}
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
 }
 
 function sitePage(site, idx) {
@@ -72,7 +101,9 @@ function sitePage(site, idx) {
     ? `<div class="notice"><div class="wrap"><span id="notice-text">Ovo je demo stranica pripremljena za ${esc(site.name)}.</span><a href="/" data-i18n="how">Kako ovo funkcioniše</a></div></div>`
     : site.showcase ? `<div class="notice"><div class="wrap"><span>Primjer stranice koju izrađuje ${esc(cfg.brand)}. Apartman je izmišljen.</span><a href="/">Naručite svoju</a></div></div>` : "";
 
-  return `${HEAD(`${site.name} · ${site.city}`, tx.tagline, `<link rel="preload" as="image" href="${photos[0].hero || photos[0].full}">`)}
+  const live = !site.demo && !site.showcase;
+  const title = live ? `${site.name}, apartman ${site.city} | direktna rezervacija` : `${site.name} · ${site.city}`;
+  return `${HEAD(title, tx.tagline + " " + tx.description.slice(0, 90), `<link rel="preload" as="image" href="${photos[0].hero || photos[0].full}">${live ? seoHead(site, photos) : ""}`, live)}
 <style>:root{--accent:${accent}}</style>
 </head>
 <body>
@@ -178,7 +209,7 @@ function offerPage() {
     : `<a class="btn btn-ink" href="mailto:${esc(cfg.contactEmail)}?subject=${encodeURIComponent("Web stranica za apartman")}"><i class="ti ti-mail" aria-hidden="true"></i>Pišite nam</a>`;
   const check = (s) => `<li><i class="ti ti-circle-check" aria-hidden="true"></i><span>${s}</span></li>`;
   const cross = (s) => `<li><i class="ti ti-circle-minus" aria-hidden="true"></i><span>${s}</span></li>`;
-  return `${HEAD(`${cfg.brand}: web stranice za apartmane`, "Web stranica za vaš apartman s kalendarom, fotografijama i upitom na WhatsApp. Direktne rezervacije bez provizije.")}
+  return `${HEAD(`${cfg.brand}: web stranice za apartmane`, "Web stranica za vaš apartman s kalendarom, fotografijama i upitom na WhatsApp. Direktne rezervacije bez provizije.", `<link rel="canonical" href="${cfg.baseUrl}/">`, true)}
 </head>
 <body>
 <header class="o-head"><div class="wrap">
@@ -298,13 +329,19 @@ await cp(path.join(ROOT, "assets"), path.join(DIST, "assets"), { recursive: true
 
 const slugs = (await readdir(path.join(ROOT, "sites"), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort();
 let idx = 0;
+const live = [];
 for (const slug of slugs) {
   const site = JSON.parse(await readFile(path.join(ROOT, "sites", slug, "site.json"), "utf8"));
   if (site.slug !== slug) throw new Error(`slug mismatch in sites/${slug}`);
   for (const l of ["bs", "en", "de"]) if (!site.text?.[l] || !site.highlights?.[l]) throw new Error(`${slug}: missing ${l} texts`);
   await mkdir(path.join(DIST, slug), { recursive: true });
+  if (!site.demo && !site.showcase) live.push(site);
   await writeFile(path.join(DIST, slug, "index.html"), sitePage(site, idx++));
 }
 await writeFile(path.join(DIST, "index.html"), offerPage());
-await writeFile(path.join(DIST, "robots.txt"), "User-agent: *\nDisallow: /\n");
+// Demo pages stay out of Google through their noindex meta tag, not robots.txt,
+// so their names are not listed publicly here.
+await writeFile(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${cfg.baseUrl}/sitemap.xml\n`);
+const urls = [`${cfg.baseUrl}/`, ...live.filter((l) => !l.domain).map((l) => `${cfg.baseUrl}/${l.slug}`)];
+await writeFile(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 console.log(`Built ${slugs.length} sites + offer page`);
