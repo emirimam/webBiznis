@@ -1,30 +1,33 @@
 # Poruke za vlasnike: prvih 10 demo stranica
 
-Šalje se s broja Udruženja ili Emirovog broja, preko WhatsAppa. Jedna poruka, a ako nema odgovora, jedan podsjetnik nakon 3 dana. Nakon toga više ne pisati.
+Šalje se preko WhatsAppa s broja StartITi: **+387 67 102 4813**. Šalje se jedna poruka. Ako nema odgovora, nakon 3 dana ide jedan podsjetnik, i poslije toga se više ne piše.
 
-Najbolje vrijeme: radnim danima 10–12 h ili 17–19 h.
+Najbolje vrijeme za slanje: radnim danima od 10 do 12 h ili od 17 do 19 h. Šalji najviše 3 do 4 poruke dnevno, da WhatsApp ne označi broj kao spam.
 
-Ako kažu "ne", zahvaliti se i obrisati njihov demo (`sites/<slug>`), pa push.
+Ako kažu "ne", zahvali se i obriši njihov demo (`sites/<slug>`), pa push.
+
+Šta se smije obećati: direktne rezervacije bez provizije, kalendar koji se sam ažurira s Bookingom i Airbnbom, i stranicu pripremljenu za Google (prijava u Search Console, opis apartmana za Google, sitemap).
+Šta se ne smije obećati: prvo mjesto na Googleu ili pin na Google Maps. Google ne dozvoljava pojedinačnim apartmanima profil na Mapsu.
 
 ---
 
 ## 1. Apartmani FAAH · +387 61 636 636
 Link: https://startiti-web.vercel.app/faah
 
-> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi iz Lukavca. Vidio sam da vam se gosti često vraćaju, pa sam za vas napravio primjer web stranice na kojoj vas mogu rezervisati direktno, bez provizije Bookinga: https://startiti-web.vercel.app/faah
-> Fotografije su zasad primjer, s vašim bi izgledala puno bolje. Ako vam se sviđa, rado vam je dovršim. Za prva tri apartmana izrada je besplatna. Ako ne, slobodno ignorišite poruku, i hvala na vremenu.
+> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Vidio sam da vam se gosti često vraćaju, pa sam za vas napravio primjer web stranice na kojoj vas mogu rezervisati direktno, bez provizije Bookinga: https://startiti-web.vercel.app/faah
+> Fotografije su zasad primjer. Ako vam se sviđa, dovršim je s vašim fotografijama, kalendarom povezanim s Bookingom i prijavom na Google. Za prva tri apartmana izrada je besplatna.
 
 ## 2. Nights & Smiles Tuzla · +387 61 193 783
 Link: https://startiti-web.vercel.app/nights-smiles
 
 > Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Pošto imate više apartmana u Slatini, napravio sam vam primjer stranice na kojoj gost vidi slobodne termine i šalje upit direktno na vaš WhatsApp, bez provizije platforme: https://startiti-web.vercel.app/nights-smiles
-> Sve jedinice mogu biti na jednoj stranici, s pravim fotografijama i kalendarom povezanim s Bookingom. Ako vas zanima, javite se. Za prva tri apartmana izrada je besplatna.
+> Sve jedinice mogu biti na jednoj stranici, a kalendar se sam ažurira s Bookingom i Airbnbom, pa nema duplih rezervacija. Za prva tri apartmana izrada je besplatna.
 
 ## 3. Apartments Karić Aerodrom Tuzla · +387 62 311 463
 Link: https://startiti-web.vercel.app/karic-aerodrom
 
-> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Putnici koji idu na rani let često traže smještaj kod aerodroma na Googleu i rezervišu tamo gdje je najlakše. Napravio sam vam primjer stranice na kojoj vas mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/karic-aerodrom
-> S vašim fotografijama i kalendarom povezanim s Bookingom radi odmah. Ako vas zanima, javite se. Za prva tri apartmana izrada je besplatna.
+> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Putnici koji idu na rani let traže smještaj kod aerodroma na Googleu i rezervišu tamo gdje je najlakše. Napravio sam vam primjer stranice na kojoj vas mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/karic-aerodrom
+> Stranicu prijavim Googleu i povežem s vašim Booking kalendarom. Za prva tri apartmana izrada je besplatna.
 
 ## 4. Pansion Beg · +387 61 649 604
 Link: https://startiti-web.vercel.app/pansion-beg
@@ -36,19 +39,19 @@ Link: https://startiti-web.vercel.app/pansion-beg
 Link: https://startiti-web.vercel.app/elegance
 
 > Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Napravio sam vam primjer web stranice na kojoj gosti vide slobodne termine i šalju upit direktno vama, bez provizije platforme: https://startiti-web.vercel.app/elegance
-> Fotografije i tekst su zasad primjer, s vašim bi bila gotova za dva dana. Ako vas zanima, javite se. Za prva tri apartmana izrada je besplatna.
+> S vašim fotografijama bi bila gotova za dva dana, s kalendarom povezanim s Bookingom. Za prva tri apartmana izrada je besplatna.
 
 ## 6. Stan na dan Tuzla · +387 60 31 33 110
 Link: https://startiti-web.vercel.app/stan-na-dan-tuzla
 
-> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Malo je smještaja u Tuzli s liftom, garažom i pristupom za invalidska kolica, a gosti koji to trebaju ciljano traže takav smještaj. Napravio sam vam primjer stranice na kojoj to jasno piše i gdje vas mogu rezervisati direktno: https://startiti-web.vercel.app/stan-na-dan-tuzla
+> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Malo je smještaja u Tuzli s liftom, garažom i pristupom za invalidska kolica, a gosti koji to trebaju ciljano ga traže na Googleu. Napravio sam vam primjer stranice na kojoj to jasno piše i gdje vas mogu rezervisati direktno: https://startiti-web.vercel.app/stan-na-dan-tuzla
 > Ako vam se sviđa, dovršim je s vašim fotografijama. Za prva tri apartmana izrada je besplatna.
 
 ## 7. Studio Apartman Banja · +387 63 039 891
 Link: https://startiti-web.vercel.app/studio-banja
 
 > Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Napravio sam vam primjer web stranice za studio kod Panonike, na kojoj gost vidi slobodne termine i javlja vam se direktno na WhatsApp, bez provizije: https://startiti-web.vercel.app/studio-banja
-> S vašim fotografijama bi bila gotova za dva dana. Ako vas zanima, javite se. Za prva tri apartmana izrada je besplatna.
+> S vašim fotografijama bi bila gotova za dva dana. Za prva tri apartmana izrada je besplatna.
 
 ## 8. DM Apartmani · +387 61 462 448
 Link: https://startiti-web.vercel.app/dm-apartmani
@@ -59,28 +62,49 @@ Link: https://startiti-web.vercel.app/dm-apartmani
 ## 9. Apartmani Aurora Tuzla · +387 66 749 844
 Link: https://startiti-web.vercel.app/aurora
 
-> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Napravio sam vam primjer web stranice za apartmane na Staroj tržnici, na kojoj vas gosti mogu rezervisati direktno, na bosanskom, engleskom ili njemačkom: https://startiti-web.vercel.app/aurora
+> Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Napravio sam vam primjer web stranice za apartmane na Staroj tržnici, na kojoj vas gosti iz dijaspore i stranci mogu rezervisati direktno, na bosanskom, engleskom ili njemačkom: https://startiti-web.vercel.app/aurora
 > Fotografije su zasad primjer. Ako vas zanima, dovršim je s vašim. Za prva tri apartmana izrada je besplatna.
 
 ## 10. Harmony Apartmani Tuzla · +387 63 944 999
 Link: https://startiti-web.vercel.app/harmony
 
 > Dobar dan! Ja sam Emir iz Udruženja mladih StartITi. Za vaše nove apartmane u centru napravio sam primjer web stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije Bookinga: https://startiti-web.vercel.app/harmony
-> S vašim fotografijama i kalendarom povezanim s Bookingom radi odmah. Ako vas zanima, javite se. Za prva tri apartmana izrada je besplatna.
+> Novom smještaju bez puno recenzija vlastita stranica pomaže da ga gosti nađu i na Googleu. Za prva tri apartmana izrada je besplatna.
 
 ---
 
 ## Podsjetnik (nakon 3 dana, samo jednom)
 
-> Pozdrav, samo da provjerim jeste li stigli pogledati stranicu. Ako trenutno nije za vas, nema problema, i hvala!
+Podsjetnik donosi nešto novo: živi primjer koji već radi.
+
+> Pozdrav! Samo da dodam: isti sistem koristim za svoj apartman u centru Tuzle, pa možete vidjeti kako izgleda kad je gotov: https://premium-tuzla.vercel.app
+> Kalendar se sam ažurira s Bookingom i Airbnbom. Ako trenutno nije za vas, nema problema, i hvala!
 
 ## Kad pitaju "koliko košta?"
 
-> Za prva tri apartmana izrada je besplatna, a mjesečno je 25 KM (hosting, kalendar i izmjene). Zauzvrat vas smijemo navesti kao referencu. Kasnije je izrada 190 KM. Ne plaćate ništa dok stranica nije gotova i dok vam se ne sviđa. Fakturu izdaje Udruženje mladih StartITi.
+> Za prva tri apartmana izrada je besplatna. Mjesečno plaćate 25 KM, a to uključuje hosting, kalendar i izmjene teksta, cijena i fotografija. Zauzvrat vas smijemo navesti kao referencu. Kasnije je izrada 190 KM. Ne plaćate ništa dok stranica nije gotova i dok vam se ne sviđa.
+
+(Fakturu spominji tek kad se riješi model naplate preko Udruženja.)
+
+## Kad pitaju "imam Booking, šta će mi ovo?"
+
+> Booking ostaje, ovo ne zamjenjuje Booking. Stranica je za goste koji vas već znaju, za stalne goste i za one koji vas nađu preko preporuke ili Googlea. Oni rezervišu direktno, a vi ne plaćate proviziju od 15 do 18%. Jedna takva rezervacija mjesečno već pokrije trošak.
+
+## Kad pitaju "hoću li biti prvi na Googleu?"
+
+> To niko pošten ne može garantovati. Ono što uradim: stranicu prijavim Googleu, napišem opis kakav Google traži i povežem je s vašim Booking i Airbnb oglasom. Tako vas Google brže nađe kad neko traži vaš naziv ili smještaj u vašem dijelu Tuzle.
+
+## Kad kažu "da": šta tražiti
+
+1. 10 do 20 fotografija (mogu i s telefona, poslane na WhatsApp kao dokument da se ne izgubi kvalitet)
+2. Tačan naziv kao na Bookingu, link na Booking i Airbnb oglas
+3. iCal link za izvoz kalendara s Bookinga (u extranetu, pod sinkronizacijom kalendara) i s Airbnba (u postavkama kalendara, pod povezivanjem kalendara). Ovi linkovi idu samo u Vercel env, nikad u repo.
+4. Cijenu od, broj gostiju, kućni red, check-in i check-out
+5. Broj za WhatsApp na koji stižu upiti
 
 ## Praćenje (korisno i za grant izvještaj)
 
-| Smještaj | Poslano | Odgovor | Sastanak | Kupio | Napomena |
+| Smještaj | Poslano | Podsjetnik | Odgovor | Kupio | Napomena |
 |---|---|---|---|---|---|
 | Apartmani FAAH | | | | | |
 | Nights & Smiles | | | | | |
