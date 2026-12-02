@@ -106,13 +106,13 @@ Podsjetnik donosi nešto novo: živi primjer koji već radi.
 
 | Smještaj | Poslano | Podsjetnik | Odgovor | Kupio | Napomena |
 |---|---|---|---|---|---|
-| Apartmani FAAH | 2.12. 15:21 | | 2.12.: "Razgovaraću sa bratom pa vam se možda i javim. Hvala vam" | | čeka odluku |
+| Apartmani FAAH | 2.12. 15:21 | | 2.12.: "Razgovaraću sa bratom pa vam se možda i javim. Hvala vam" | | Emir zahvalio 15:23, čeka odluku |
 | Nights & Smiles | | | | | |
 | Karić Aerodrom | | | | | |
 | Pansion Beg | | | | | |
 | Elegance | 2.12. 15:22 | | | | |
 | Stan na dan Tuzla | | | | | |
-| Studio Banja | 2.12. 15:22 | | | | Business račun |
+| Studio Banja | 2.12. 15:22 | | 2.12.: "Ja imam samo jedan apartman!" → Emir: OK, prva tri besplatno | | Business račun, topao kontakt |
 | DM Apartmani | | | | | |
 | Aurora | | | | | |
 | Harmony | 2.12. 15:23 | | | | |
