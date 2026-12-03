@@ -1,0 +1,61 @@
+{
+  "slug": "eleven-elf",
+  "name": "Apartman Eleven-Elf",
+  "demo": true,
+  "accent": "#3b5b8c",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Safvet bega Bašagića 6, Tuzla",
+  "phone": "+387 61 873 870",
+  "lat": 44.5405,
+  "lon": 18.675,
+  "maxGuests": 4,
+  "amenities": [
+    "wifi",
+    "ac",
+    "kitchen",
+    "balcony",
+    "lift",
+    "view",
+    "heating",
+    "parking"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 0,
+  "text": {
+    "bs": {
+      "tagline": "Apartman na 11. spratu s balkonom i pogledom na stari grad Tuzle.",
+      "description": "Oko 50 m², dvije odvojene spavaće sobe i kauč na razvlačenje, za do četiri gosta. Zgrada ima lift, a apartman klimu, grijanje i WiFi.",
+      "location": "Do glavne pješačke zone ima manje od dvije minute hoda, a sve u centru Tuzle je na dohvat ruke."
+    },
+    "en": {
+      "tagline": "11th-floor apartment with a balcony overlooking Tuzla's old town.",
+      "description": "About 50 m², two separate bedrooms and a sofa bed, for up to four guests. The building has a lift; the flat has air conditioning, heating and WiFi.",
+      "location": "The main pedestrian zone is under two minutes' walk away, with all of central Tuzla close by."
+    },
+    "de": {
+      "tagline": "Apartment im 11. Stock mit Balkon und Blick auf die Altstadt von Tuzla.",
+      "description": "Rund 50 m², zwei getrennte Schlafzimmer und ein Schlafsofa für bis zu vier Gäste. Aufzug im Haus, Klimaanlage, Heizung und WLAN.",
+      "location": "Die Fußgängerzone ist weniger als zwei Gehminuten entfernt, das ganze Zentrum liegt nah."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Pogled na stari grad s 11. sprata",
+      "Dvije spavaće sobe, do 4 gosta",
+      "Dvije minute do pješačke zone"
+    ],
+    "en": [
+      "Old-town view from the 11th floor",
+      "Two bedrooms, up to 4 guests",
+      "Two minutes to the pedestrian zone"
+    ],
+    "de": [
+      "Altstadtblick aus dem 11. Stock",
+      "Zwei Schlafzimmer, bis 4 Gäste",
+      "Zwei Minuten zur Fußgängerzone"
+    ]
+  },
+  "approx": true
+}

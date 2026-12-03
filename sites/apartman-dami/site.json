@@ -1,0 +1,61 @@
+{
+  "slug": "apartman-dami",
+  "name": "Apartman DAMi",
+  "demo": true,
+  "accent": "#6b3a5b",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "VI bosanske brigade 55, Tuzla",
+  "phone": "+387 61 428 177",
+  "lat": 44.544,
+  "lon": 18.6785,
+  "maxGuests": 3,
+  "amenities": [
+    "garage",
+    "parking",
+    "lift",
+    "wifi",
+    "ac",
+    "kitchen",
+    "washer",
+    "towels"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 3,
+  "text": {
+    "bs": {
+      "tagline": "Novi apartman od 33 m² na petom spratu, s liftom i garažom u zgradi.",
+      "description": "Uredan i potpuno opremljen apartman u novoj zgradi s video nadzorom na ulazu. Na upit je moguć i prevoz s aerodroma.",
+      "location": "Blizu centra Tuzle, Panonskih jezera i SKPC Mejdan."
+    },
+    "en": {
+      "tagline": "New 33 m² apartment on the fifth floor, with a lift and a garage in the building.",
+      "description": "Tidy, fully equipped flat in a new building with video surveillance at the entrance. Airport transfer on request.",
+      "location": "Close to Tuzla centre, the Pannonian lakes and the Mejdan sports centre."
+    },
+    "de": {
+      "tagline": "Neues 33-m²-Apartment im fünften Stock, mit Aufzug und Garage im Haus.",
+      "description": "Gepflegt und voll ausgestattet, Neubau mit Videoüberwachung am Eingang. Flughafentransfer auf Anfrage.",
+      "location": "Nahe dem Zentrum, den Pannonischen Seen und dem Sportzentrum Mejdan."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Garaža u zgradi",
+      "Nova zgrada s liftom",
+      "Blizu jezera i Mejdana"
+    ],
+    "en": [
+      "Garage in the building",
+      "New building with a lift",
+      "Near the lakes and Mejdan"
+    ],
+    "de": [
+      "Garage im Haus",
+      "Neubau mit Aufzug",
+      "Nahe Seen und Mejdan"
+    ]
+  },
+  "approx": true
+}

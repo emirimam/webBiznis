@@ -1,0 +1,61 @@
+{
+  "slug": "bjelasnica-na-stazi",
+  "name": "Apartman Bjelašnica Na stazi",
+  "demo": true,
+  "accent": "#2f6f8f",
+  "city": "Bjelašnica",
+  "region": "bjelasnica",
+  "address": "Babin Do, Bjelašnica",
+  "phone": "+387 61 230 074",
+  "lat": 43.71887,
+  "lon": 18.284,
+  "maxGuests": 4,
+  "amenities": [
+    "ski",
+    "garage",
+    "parking",
+    "wifi",
+    "kitchen",
+    "lift",
+    "view",
+    "towels",
+    "heating"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 1,
+  "text": {
+    "bs": {
+      "tagline": "Apartman u Babinom Dolu s pogledom i izlaskom direktno na ski stazu.",
+      "description": "45 m² u novoj zgradi s liftom: spavaća soba i kauč na razvlačenje za do četiri gosta, vlastita garaža i ostava za skije. Minimalan boravak dvije noći.",
+      "location": "Restoran je stotinjak metara od zgrade, a prodavnica 200 do 300 metara."
+    },
+    "en": {
+      "tagline": "Apartment in Babin Do with a view of and direct access to the ski slope.",
+      "description": "45 m² in a new building with a lift: a bedroom and a sofa bed for up to four guests, a private garage and a ski storage room. Two-night minimum stay.",
+      "location": "A restaurant is about 100 m from the building and a shop 200 to 300 m."
+    },
+    "de": {
+      "tagline": "Apartment in Babin Do mit Blick auf die Piste und direktem Zugang.",
+      "description": "45 m² in einem Neubau mit Aufzug: Schlafzimmer und Schlafsofa für bis zu vier Gäste, eigene Garage und Skiraum. Mindestaufenthalt zwei Nächte.",
+      "location": "Ein Restaurant liegt etwa 100 m entfernt, ein Laden 200 bis 300 m."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Direktno na stazu",
+      "Vlastita garaža i ostava za skije",
+      "Nova zgrada s liftom"
+    ],
+    "en": [
+      "Straight onto the slope",
+      "Private garage and ski room",
+      "New building with a lift"
+    ],
+    "de": [
+      "Direkt an der Piste",
+      "Eigene Garage und Skiraum",
+      "Neubau mit Aufzug"
+    ]
+  }
+}

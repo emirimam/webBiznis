@@ -1,0 +1,61 @@
+{
+  "slug": "pansion-umoljani",
+  "name": "Pansion Umoljani",
+  "demo": true,
+  "accent": "#6b4a2e",
+  "city": "Umoljani",
+  "region": "bjelasnica",
+  "address": "Umoljani bb, Bjelašnica",
+  "phone": "+387 61 228 142",
+  "lat": 43.673576,
+  "lon": 18.226389,
+  "maxGuests": 4,
+  "amenities": [
+    "restaurant",
+    "parking",
+    "wifi",
+    "terrace",
+    "garden",
+    "playground",
+    "view",
+    "family",
+    "heating"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 6,
+  "text": {
+    "bs": {
+      "tagline": "Porodični pansion u selu Umoljani na Bjelašnici, s domaćom kuhinjom.",
+      "description": "Pet smještajnih jedinica, od dvokrevetnih soba do brvnare i apartmana. Gosti posebno hvale domaću večeru, bogat doručak i ljubazne domaćine, a na Bookingu je ocjena 9,2 iz 156 recenzija.",
+      "location": "U Umoljanima, tradicionalnom selu na Bjelašnici. U objektu je restoran, a uz kuću bašta i igralište."
+    },
+    "en": {
+      "tagline": "Family guesthouse in the village of Umoljani on Bjelašnica, with home cooking.",
+      "description": "Five units, from double rooms to a chalet and an apartment. Guests especially praise the home-cooked dinners, generous breakfasts and friendly hosts; rated 9.2 on Booking from 156 reviews.",
+      "location": "In Umoljani, a traditional village on Bjelašnica. On-site restaurant, garden and playground."
+    },
+    "de": {
+      "tagline": "Familienpension im Dorf Umoljani auf der Bjelašnica, mit Hausmannskost.",
+      "description": "Fünf Einheiten, vom Doppelzimmer bis zu Chalet und Apartment. Gäste loben Abendessen, Frühstück und die herzlichen Gastgeber; bei Booking 9,2 aus 156 Bewertungen.",
+      "location": "In Umoljani, einem traditionellen Dorf auf der Bjelašnica. Restaurant im Haus, Garten und Spielplatz."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Domaća večera i doručak",
+      "9,2 iz 156 recenzija",
+      "Restoran u objektu"
+    ],
+    "en": [
+      "Home-cooked dinner and breakfast",
+      "9.2 from 156 reviews",
+      "On-site restaurant"
+    ],
+    "de": [
+      "Hausgemachtes Abendessen und Frühstück",
+      "9,2 aus 156 Bewertungen",
+      "Restaurant im Haus"
+    ]
+  }
+}

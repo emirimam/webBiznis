@@ -1,0 +1,61 @@
+{
+  "slug": "mellain-pogled",
+  "name": "Luxury Apartment with a stunning view",
+  "demo": true,
+  "accent": "#3a4f6b",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Stambeni dio kompleksa Mellain, Tuzla",
+  "phone": "+387 61 945 340",
+  "lat": 44.538,
+  "lon": 18.684,
+  "maxGuests": 4,
+  "amenities": [
+    "garage",
+    "parking",
+    "wifi",
+    "ac",
+    "kitchen",
+    "washer",
+    "balcony",
+    "view"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 2,
+  "text": {
+    "bs": {
+      "tagline": "Apartman od 70 m² na 14. spratu s panoramskim balkonom nad Tuzlom.",
+      "description": "Gosti ga na Airbnbu ocjenjuju sa 4,98 iz 56 recenzija i spada među 10% najboljih oglasa. Parking u podzemnoj garaži je besplatan.",
+      "location": "U kompleksu Mellain, oko 800 metara od Panonskih jezera. U istoj zgradi su UniBristol spa, supermarket i restoran."
+    },
+    "en": {
+      "tagline": "70 m² apartment on the 14th floor with a panoramic balcony over Tuzla.",
+      "description": "Guests rate it 4.98 on Airbnb from 56 reviews, in the top 10% of listings. Free parking in the underground garage.",
+      "location": "In the Mellain complex, about 800 m from the Pannonian lakes. UniBristol spa, a supermarket and a restaurant are in the same building."
+    },
+    "de": {
+      "tagline": "70-m²-Apartment im 14. Stock mit Panoramabalkon über Tuzla.",
+      "description": "Bei Airbnb mit 4,98 aus 56 Bewertungen, unter den besten 10 % der Inserate. Kostenloser Parkplatz in der Tiefgarage.",
+      "location": "Im Komplex Mellain, etwa 800 m von den Pannonischen Seen. UniBristol Spa, Supermarkt und Restaurant im selben Gebäude."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Panoramski balkon, 14. sprat",
+      "4,98 na Airbnbu",
+      "Spa i supermarket u zgradi"
+    ],
+    "en": [
+      "Panoramic balcony, 14th floor",
+      "4.98 on Airbnb",
+      "Spa and supermarket in the building"
+    ],
+    "de": [
+      "Panoramabalkon, 14. Stock",
+      "4,98 bei Airbnb",
+      "Spa und Supermarkt im Haus"
+    ]
+  },
+  "approx": true
+}

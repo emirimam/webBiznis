@@ -1,0 +1,60 @@
+{
+  "slug": "apartman-kalaba",
+  "name": "Apartman Kalaba",
+  "demo": true,
+  "accent": "#7a3e48",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Tuzla, blizu centra i Panonskih jezera",
+  "phone": "+387 61 744 033",
+  "lat": 44.537,
+  "lon": 18.68,
+  "maxGuests": 6,
+  "amenities": [
+    "parking",
+    "garage",
+    "garden",
+    "terrace",
+    "kitchen",
+    "heating",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 4,
+  "text": {
+    "bs": {
+      "tagline": "Trosoban apartman od 70 m² s vlastitim ulazom, terasom i dvorištem.",
+      "description": "Dvorište s roštiljem, privatni parking pod video nadzorom 24 sata i garaža po dogovoru. Na dolasku vas čekaju kafa, čaj i piće.",
+      "location": "Blizu centra Tuzle i Panonskih jezera, 12 do 13 km od Međunarodnog aerodroma Tuzla."
+    },
+    "en": {
+      "tagline": "Three-bedroom 70 m² apartment with its own entrance, a terrace and a yard.",
+      "description": "A yard with a barbecue, private parking with 24-hour video surveillance, and a garage by arrangement. Coffee, tea and drinks wait for you on arrival.",
+      "location": "Close to Tuzla centre and the Pannonian lakes, 12 to 13 km from Tuzla International Airport."
+    },
+    "de": {
+      "tagline": "70-m²-Apartment mit drei Schlafzimmern, eigenem Eingang, Terrasse und Hof.",
+      "description": "Hof mit Grill, privater Parkplatz mit 24-Stunden-Videoüberwachung, Garage nach Absprache. Kaffee, Tee und Getränke zur Begrüßung.",
+      "location": "Nahe dem Zentrum und den Pannonischen Seen, 12 bis 13 km vom Flughafen Tuzla."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Vlastiti ulaz i dvorište s roštiljem",
+      "Parking pod nadzorom 24 h",
+      "Kafa i piće na dolasku"
+    ],
+    "en": [
+      "Own entrance and barbecue yard",
+      "Parking under 24 h surveillance",
+      "Coffee and drinks on arrival"
+    ],
+    "de": [
+      "Eigener Eingang, Hof mit Grill",
+      "Parkplatz mit 24-h-Überwachung",
+      "Kaffee und Getränke zur Ankunft"
+    ]
+  },
+  "approx": true
+}

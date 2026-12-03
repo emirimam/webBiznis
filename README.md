@@ -27,6 +27,11 @@ Projekat Udruženja mladih StartITi. Jedan kod za sve stranice; svaki vlasnik ap
 
 ## Sadržaji (`amenities`)
 
-`parking, garage, wifi, ac, kitchen, washer, terrace, balcony, garden, playground, lift, accessible, view, shuttle, family, towels, heating`
+`parking, garage, wifi, ac, kitchen, washer, terrace, balcony, garden, playground, lift, accessible, view, shuttle, family, towels, heating, ski, fireplace, restaurant`
+
+## Regija i karta
+
+- `"region"`: `tuzla` (zadano), `jahorina` ili `bjelasnica`. Određuje udaljenosti u bloku "Šta je u blizini".
+- `"approx": true` kad koordinate nisu tačne (karta se prikaže bez pina).
 
 Commitovi moraju biti potpisani kao `emirimamovice@gmail.com`, inače Vercel ne pušta deploy.

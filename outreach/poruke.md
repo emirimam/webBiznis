@@ -188,3 +188,195 @@ Podsjetnik donosi nešto novo: živi primjer koji već radi.
 | DM Apartmani | | | | | |
 | Aurora | | | | | |
 | Harmony | 2.12. 15:23 | | | | |
+
+---
+
+## Krug 2 (od 3.12.): Tuzla, Jahorina, Bjelašnica · 6 dnevno
+
+Red slanja i statusi su u `outreach/queue.json`. Ovdje je tekst za pregled.
+
+### 2026-12-03
+
+#### Apartman Eleven-Elf · +387 61 873 870 · Tuzla
+Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/eleven-elf-apartman-tuzla/
+> Dobar dan!
+>
+> Javljam se zbog vašeg apartmana Eleven-Elf.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Apartman na 11. spratu s balkonom prema starom gradu, dvije minute od pješačke zone, rijetkost je u Tuzli. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/eleven-elf
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman Bjelašnica Na stazi · +387 61 230 074 · Bjelašnica
+Izvor broja: https://olx.ba/artikal/36272954/apartman-bjelasnica-na-stazi/
+> Dobar dan!
+>
+> Javljam se zbog vašeg apartmana na stazi u Babinom Dolu.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Apartman s izlaskom direktno na stazu i vlastitom garažom skijaši ciljano traže, posebno sada u sezoni. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/bjelasnica-na-stazi
+>
+> Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Vikendica Sema · +387 61 276 128 · Jahorina
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/vikendica-sema-o79
+> Dobar dan!
+>
+> Javljam se zbog Vikendice Sema na Jahorini.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Vikendica desetak metara od nove šestosjedne žičare na Poljicama je upravo ono što skijaši traže ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/vikendica-sema
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+### 2026-12-04
+
+#### Apartman Sedam · +387 61 814 331 · Tuzla
+Izvor broja: https://tztz.ba/ba/?page_id=16655
+> Dobar dan!
+>
+> Javljam se zbog Apartmana Sedam na Stupinama.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Renoviran apartman s liftom i besplatnim parkingom, blizu Univerziteta i Mellaina, odgovara i porodicama i poslovnim gostima. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-sedam
+>
+> Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman Kalaba · +387 61 744 033 · Tuzla
+Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/apartman-kalaba/
+> Dobar dan!
+>
+> Javljam se zbog Apartmana Kalaba.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Vlastiti ulaz, dvorište s roštiljem i parking pod nadzorom su ono što porodice i gosti iz dijaspore traže u Tuzli. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-kalaba
+>
+> Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman Hobbit · +387 64 424 2450 · Bjelašnica
+Izvor broja: https://olx.ba/artikal/31481497/apartman-hobbit-bjelasnica-babin-do/
+> Dobar dan!
+>
+> Javljam se zbog Apartmana Hobbit na Bjelašnici.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 10 od gostiju, kamin i pogled na staze iz Babinog Dola zaslužuju i vlastitu stranicu. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-hobbit
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Pansion Umoljani · +387 61 228 142 · Bjelašnica
+Izvor broja: https://mbv.ba/en/selo/umoljani-en/
+> Dobar dan!
+>
+> Javljam se zbog Pansiona Umoljani.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Gosti vas na Bookingu hvale zbog domaće večere i bogatog doručka, uz ocjenu 9,2 iz 156 recenzija. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/pansion-umoljani
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Planinska kuća Marija · +387 65 715 419 · Jahorina
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/planinska-kuca-marija-o293
+> Dobar dan!
+>
+> Javljam se zbog Planinske kuće Marija na Jahorini.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Gosti vas hvale zbog lokacije pedesetak metara od staze i toplih apartmana s kaminom. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/planinska-kuca-marija
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Planinska kuća Ana M · +387 66 189 084 · Jahorina
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/planinska-kuća-ana-m-jahorina-o264
+> Dobar dan!
+>
+> Javljam se zbog Planinske kuće Ana M na Jahorini.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Kuća na samoj stazi povezanoj s Poljicama, za devet gostiju, upravo je ono što porodice traže ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/ana-m-jahorina
+>
+> Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+### 2026-12-05
+
+#### Luxury Apartment with a stunning view (Mellain) · +387 61 945 340 · Tuzla
+Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/luxury-apartment-with-a-stunning-view/
+> Dobar dan!
+>
+> Javljam se zbog vašeg apartmana s pogledom u Mellainu.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 4,98 na Airbnbu i panoramski balkon na 14. spratu govore sami za sebe. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/mellain-pogled
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman DAMi · +387 61 428 177 · Tuzla
+Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/apartman-dami/
+> Dobar dan!
+>
+> Javljam se zbog Apartmana DAMi.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Novi apartman s liftom i garažom u zgradi, blizu Panonskih jezera i Mejdana, gostima je lako preporučiti. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-dami
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Koliba Umoljani · +387 61 511 323 · Bjelašnica
+Izvor broja: https://mbv.ba/en/selo/umoljani-en/
+> Dobar dan!
+>
+> Javljam se zbog Kolibe Umoljani.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,3 iz 191 recenzije i pogled preko doline Umoljana pokazuju koliko vas gosti cijene. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/koliba-umoljani
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Na krovu svijeta · +387 61 387 188 · Bjelašnica
+Izvor broja: https://mbv.ba/en/selo/lukomir-en/
+> Dobar dan!
+>
+> Javljam se zbog vašeg smještaja Na krovu svijeta u Lukomiru.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,6 i sobe s kaminom u Lukomiru, najvišem selu Bjelašnice, priča je koju gosti žele pročitati. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/na-krovu-svijeta
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Vučko apartman 417 · +387 65 285 050 · Jahorina
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/vučko-apartman-417-o102
+> Dobar dan!
+>
+> Javljam se zbog apartmana 417 u Vučku na Jahorini.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Apartman s pogledom na stazu, pedesetak metara od centra Jahorine, skijaši traže upravo ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/vucko-417
+>
+> Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartmani Etno · +387 65 532 398 · Jahorina
+Izvor broja: https://jahorina-etno.com/smjestaj/
+> Dobar dan!
+>
+> Javljam se zbog Apartmana Etno na Jahorini.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Pedesetak metara od žičare na Poljicama, s vlastitim restoranom i iznajmljivanjem ski opreme, nudite više od smještaja. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartmani-etno
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.

@@ -1,0 +1,58 @@
+{
+  "slug": "koliba-umoljani",
+  "name": "Koliba Umoljani",
+  "demo": true,
+  "accent": "#7a5a2e",
+  "city": "Umoljani",
+  "region": "bjelasnica",
+  "address": "Umoljani 58, Bjelašnica",
+  "phone": "+387 61 511 323",
+  "lat": 43.67054,
+  "lon": 18.222051,
+  "maxGuests": 4,
+  "amenities": [
+    "restaurant",
+    "parking",
+    "terrace",
+    "garden",
+    "view",
+    "heating"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 4,
+  "text": {
+    "bs": {
+      "tagline": "Brvnare na 1.370 metara s pogledom preko doline Umoljana na Bjelašnicu.",
+      "description": "Gosti hvale hranu, ugodne brvnare i domaćine, a ocjena je 9,3 iz 191 recenzije. U objektu su restoran i bar, parking je besplatan, a kućni ljubimci su dobrodošli.",
+      "location": "U Umoljanima, tradicionalnom selu na Bjelašnici."
+    },
+    "en": {
+      "tagline": "Log cabins at 1,370 m with views across the Umoljani valley to Bjelašnica.",
+      "description": "Guests praise the food, the cosy cabins and the hosts; rated 9.3 from 191 reviews. On-site restaurant and bar, free parking, pets welcome.",
+      "location": "In Umoljani, a traditional village on Bjelašnica."
+    },
+    "de": {
+      "tagline": "Blockhütten auf 1.370 m mit Blick über das Tal von Umoljani zur Bjelašnica.",
+      "description": "Gäste loben Essen, gemütliche Hütten und Gastgeber; 9,3 aus 191 Bewertungen. Restaurant und Bar im Haus, kostenloser Parkplatz, Haustiere willkommen.",
+      "location": "In Umoljani, einem traditionellen Dorf auf der Bjelašnica."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "9,3 iz 191 recenzije",
+      "Pogled na dolinu Umoljana",
+      "Restoran i bar u objektu"
+    ],
+    "en": [
+      "9.3 from 191 reviews",
+      "Umoljani valley views",
+      "Restaurant and bar on site"
+    ],
+    "de": [
+      "9,3 aus 191 Bewertungen",
+      "Blick ins Tal von Umoljani",
+      "Restaurant und Bar im Haus"
+    ]
+  }
+}

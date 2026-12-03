@@ -1,0 +1,60 @@
+{
+  "slug": "vucko-417",
+  "name": "Vučko apartman 417",
+  "demo": true,
+  "accent": "#2f4f6f",
+  "city": "Jahorina",
+  "region": "jahorina",
+  "address": "Aparthotel Vučko, Olimpijska 1, Jahorina",
+  "phone": "+387 65 285 050",
+  "lat": 43.737,
+  "lon": 18.566,
+  "maxGuests": 6,
+  "amenities": [
+    "ski",
+    "wifi",
+    "kitchen",
+    "balcony",
+    "view",
+    "heating",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 6,
+  "text": {
+    "bs": {
+      "tagline": "Apartman u Vučku s pogledom na stazu, u samom centru Jahorine.",
+      "description": "Dva kupatila, centralno grijanje, mala kuhinja i balkon iz dnevnog boravka. U kompleksu Vučko je i igraonica za djecu.",
+      "location": "Centar, autobuska stanica, restoran i ambulanta su pedesetak metara od apartmana."
+    },
+    "en": {
+      "tagline": "Apartment in Vučko with a view of the slope, in the very centre of Jahorina.",
+      "description": "Two bathrooms, central heating, a small kitchen and a balcony off the living room. The Vučko complex has a children's playroom.",
+      "location": "The centre, bus stop, restaurant and clinic are about 50 m away."
+    },
+    "de": {
+      "tagline": "Apartment im Vučko mit Pistenblick, mitten im Zentrum von Jahorina.",
+      "description": "Zwei Bäder, Zentralheizung, kleine Küche und Balkon vom Wohnzimmer. Im Komplex Vučko gibt es ein Spielzimmer für Kinder.",
+      "location": "Zentrum, Bushaltestelle, Restaurant und Ambulanz sind etwa 50 m entfernt."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Pogled na stazu",
+      "Dva kupatila",
+      "50 m do centra"
+    ],
+    "en": [
+      "Slope view",
+      "Two bathrooms",
+      "50 m to the centre"
+    ],
+    "de": [
+      "Pistenblick",
+      "Zwei Bäder",
+      "50 m zum Zentrum"
+    ]
+  },
+  "approx": true
+}

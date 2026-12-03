@@ -1,0 +1,61 @@
+{
+  "slug": "na-krovu-svijeta",
+  "name": "Na krovu svijeta",
+  "demo": true,
+  "accent": "#5a4a7a",
+  "city": "Lukomir",
+  "region": "bjelasnica",
+  "address": "Gornji Lukomir bb, Bjelašnica",
+  "phone": "+387 61 387 188",
+  "lat": 43.635,
+  "lon": 18.194,
+  "maxGuests": 6,
+  "amenities": [
+    "fireplace",
+    "parking",
+    "wifi",
+    "terrace",
+    "garden",
+    "view",
+    "heating",
+    "washer"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 5,
+  "text": {
+    "bs": {
+      "tagline": "Mali pansion s tri sobe u Lukomiru, najvišem tradicionalnom selu Bjelašnice.",
+      "description": "Sobe imaju kamin i terasu s pogledom na baštu i planinu. Gosti ga ocjenjuju sa 9,6, a parking je besplatan.",
+      "location": "U Gornjem Lukomiru, najudaljenijem i najvišem tradicionalnom selu na Bjelašnici."
+    },
+    "en": {
+      "tagline": "A small three-room guesthouse in Lukomir, Bjelašnica's highest traditional village.",
+      "description": "Rooms have a fireplace and a terrace with garden and mountain views. Guests rate it 9.6; free parking.",
+      "location": "In Gornji Lukomir, the most remote and highest traditional village on Bjelašnica."
+    },
+    "de": {
+      "tagline": "Kleine Pension mit drei Zimmern in Lukomir, dem höchsten Bergdorf der Bjelašnica.",
+      "description": "Zimmer mit Kamin und Terrasse mit Garten- und Bergblick. Gästebewertung 9,6, kostenloser Parkplatz.",
+      "location": "In Gornji Lukomir, dem abgelegensten und höchsten traditionellen Dorf der Bjelašnica."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Ocjena 9,6",
+      "Sobe s kaminom i terasom",
+      "Najviše selo Bjelašnice"
+    ],
+    "en": [
+      "Rated 9.6",
+      "Rooms with fireplace and terrace",
+      "Bjelašnica's highest village"
+    ],
+    "de": [
+      "Bewertung 9,6",
+      "Zimmer mit Kamin und Terrasse",
+      "Höchstes Dorf der Bjelašnica"
+    ]
+  },
+  "approx": true
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "apartman-hobbit",
+  "name": "Apartman Hobbit",
+  "demo": true,
+  "accent": "#4a6b3f",
+  "city": "Bjelašnica",
+  "region": "bjelasnica",
+  "address": "Babin Do bb, Bjelašnica",
+  "phone": "+387 64 424 2450",
+  "lat": 43.724,
+  "lon": 18.283,
+  "maxGuests": 8,
+  "amenities": [
+    "ski",
+    "fireplace",
+    "parking",
+    "wifi",
+    "kitchen",
+    "washer",
+    "balcony",
+    "view",
+    "family",
+    "heating"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 5,
+  "text": {
+    "bs": {
+      "tagline": "Apartman u Babinom Dolu, oko 250 metara od ski lifta, s kaminom.",
+      "description": "67 m², dvije spavaće sobe i zastakljeni balkon s pogledom na staze i šumu. Za večeri tu su kamin, veliki TV, PlayStation, stoni tenis i sanke. Gosti na Bookingu daju ocjenu 10.",
+      "location": "U Babinom Dolu, nadomak staza Bjelašnice. Apartman je za porodice i parove."
+    },
+    "en": {
+      "tagline": "Apartment in Babin Do, about 250 m from the ski lift, with a fireplace.",
+      "description": "67 m², two bedrooms and a glazed balcony overlooking the slopes and forest. For the evenings: a fireplace, a big TV, PlayStation, table tennis and sleds. Guests rate it 10 on Booking.",
+      "location": "In Babin Do, right by the Bjelašnica slopes. For families and couples."
+    },
+    "de": {
+      "tagline": "Apartment in Babin Do, etwa 250 m vom Skilift, mit Kamin.",
+      "description": "67 m², zwei Schlafzimmer und ein verglaster Balkon mit Blick auf Pisten und Wald. Für die Abende: Kamin, großer Fernseher, PlayStation, Tischtennis und Schlitten. Bei Booking mit 10 bewertet.",
+      "location": "In Babin Do, direkt an den Pisten der Bjelašnica. Für Familien und Paare."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "250 m do ski lifta",
+      "Kamin i pogled na staze",
+      "Ocjena 10 na Bookingu"
+    ],
+    "en": [
+      "250 m to the ski lift",
+      "Fireplace and slope views",
+      "Rated 10 on Booking"
+    ],
+    "de": [
+      "250 m zum Skilift",
+      "Kamin und Pistenblick",
+      "Bewertung 10 bei Booking"
+    ]
+  },
+  "approx": true
+}

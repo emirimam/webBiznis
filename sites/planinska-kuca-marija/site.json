@@ -1,0 +1,59 @@
+{
+  "slug": "planinska-kuca-marija",
+  "name": "Planinska kuća Marija",
+  "demo": true,
+  "accent": "#8c3b3b",
+  "city": "Jahorina",
+  "region": "jahorina",
+  "address": "Jahorina",
+  "phone": "+387 65 715 419",
+  "lat": 43.7372,
+  "lon": 18.5612,
+  "maxGuests": 6,
+  "amenities": [
+    "ski",
+    "fireplace",
+    "parking",
+    "wifi",
+    "kitchen",
+    "heating",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 0,
+  "text": {
+    "bs": {
+      "tagline": "Šest apartmana za dvije do šest osoba, pedesetak metara od ski staze.",
+      "description": "Gosti hvale čiste, tople i prostrane apartmane s kaminom i domaćina koji uvijek pomogne. Na Bookingu je ocjena 8,9, a lokacija 9,7. Parking je privatan, a u objektu je i iznajmljivanje ski opreme.",
+      "location": "Na strani centra Jahorine, oko 50 metara od staze."
+    },
+    "en": {
+      "tagline": "Six apartments for two to six guests, about 50 m from the ski run.",
+      "description": "Guests praise the clean, warm, spacious apartments with fireplaces and a host who always helps. Rated 8.9 on Booking, location 9.7. Private parking and ski hire on site.",
+      "location": "On the Jahorina centre side, about 50 m from the slope."
+    },
+    "de": {
+      "tagline": "Sechs Apartments für zwei bis sechs Gäste, etwa 50 m von der Piste.",
+      "description": "Gäste loben die sauberen, warmen, geräumigen Apartments mit Kamin und den hilfsbereiten Gastgeber. Booking 8,9, Lage 9,7. Privatparkplatz und Skiverleih im Haus.",
+      "location": "Auf der Seite des Zentrums von Jahorina, etwa 50 m von der Piste."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "50 m do staze",
+      "Apartmani s kaminom",
+      "Lokacija 9,7 na Bookingu"
+    ],
+    "en": [
+      "50 m to the slope",
+      "Apartments with fireplaces",
+      "Location rated 9.7 on Booking"
+    ],
+    "de": [
+      "50 m zur Piste",
+      "Apartments mit Kamin",
+      "Lage 9,7 bei Booking"
+    ]
+  }
+}

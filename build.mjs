@@ -27,6 +27,17 @@ const LANDMARKS = [
   { key: "square", lat: 44.5386, lon: 18.6762 },
   { key: "airport", lat: 44.4587, lon: 18.7248 }
 ];
+// Region-specific nearby points. "tuzla" is the default; mountain regions have no stock photo.
+const REGIONS = {
+  tuzla: { landmarks: LANDMARKS, figure: true },
+  jahorina: { figure: false, landmarks: [
+    { key: "jahCentre", lat: 43.7370, lon: 18.5650 },
+    { key: "poljice", lat: 43.7267, lon: 18.5725 }
+  ] },
+  bjelasnica: { figure: false, landmarks: [
+    { key: "babinDo", lat: 43.7189, lon: 18.2840 }
+  ] }
+};
 function km(a, b) {
   const R = 6371, r = Math.PI / 180;
   const dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
@@ -93,7 +104,8 @@ function sitePage(site, idx) {
   const isPlaceholder = !site.photos?.length;
   const { lat, lon } = site;
   const bbox = [lon - 0.008, lat - 0.004, lon + 0.008, lat + 0.004].map((n) => n.toFixed(5)).join(",");
-  const near = LANDMARKS.map((l) => ({ key: l.key, km: Math.round(km(site, l) * 100) / 100 })).sort((a, b) => a.km - b.km);
+  const region = REGIONS[site.region] || REGIONS.tuzla;
+  const near = site.approx ? [] : region.landmarks.map((l) => ({ key: l.key, km: Math.max(0.01, Math.round(km(site, l) * 1000) / 1000) })).sort((a, b) => a.km - b.km);
   const data = { slug: site.slug, name: site.name, phoneDigits: pd, text: site.text, highlights: site.highlights, amenities: site.amenities, near };
   const accent = /^#[0-9a-fA-F]{6}$/.test(site.accent || "") ? site.accent : "#2e7d86";
   const initials = site.name.replace(/^(apartmani|apartman|apartments|studio|pansion)\s+/i, "").split(/\s+/).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
@@ -169,14 +181,14 @@ ${notice}
 
   <section class="block">
     <h2 data-i18n="near">Šta je u blizini</h2>
-    <div class="near">
-      <figure><img src="${LAKE.src}" alt="Panonska slana jezera u Tuzli" loading="lazy"><figcaption>${LAKE.credit}</figcaption></figure>
+    <div class="near${region.figure ? "" : " near-solo"}">
+      ${region.figure ? `<figure><img src="${LAKE.src}" alt="Panonska slana jezera u Tuzli" loading="lazy"><figcaption>${LAKE.credit}</figcaption></figure>` : ""}
       <div>
         <p data-c="location">${esc(tx.location)}</p>
         <ul class="dist" id="dist"></ul>
       </div>
     </div>
-    <iframe class="map" title="Karta" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lon}"></iframe>
+    <iframe class="map" title="Karta" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik${site.approx ? "" : `&marker=${lat},${lon}`}"></iframe>
   </section>
 
   <section class="block">

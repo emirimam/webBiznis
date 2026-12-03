@@ -1,0 +1,61 @@
+{
+  "slug": "apartman-sedam",
+  "name": "Apartman Sedam",
+  "demo": true,
+  "accent": "#5b6b3a",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Stupine B7, Tuzla",
+  "phone": "+387 61 814 331",
+  "lat": 44.542,
+  "lon": 18.693,
+  "maxGuests": 4,
+  "amenities": [
+    "parking",
+    "wifi",
+    "kitchen",
+    "washer",
+    "balcony",
+    "lift",
+    "towels",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 3,
+  "text": {
+    "bs": {
+      "tagline": "Potpuno renoviran apartman od 58 m² na Stupinama, u zgradi s liftom.",
+      "description": "Apartman je renoviran 2022. godine, na trećem je spratu, s balkonom, kuhinjom i mašinom za veš. Oko zgrade je besplatan parking.",
+      "location": "U blizini su Hotel Tuzla, Mellain i Univerzitet u Tuzli, a taksi stajalište je odmah tu."
+    },
+    "en": {
+      "tagline": "Fully renovated 58 m² apartment in Stupine, in a building with a lift.",
+      "description": "Renovated in 2022, on the third floor, with a balcony, kitchen and washing machine. Free parking around the building.",
+      "location": "Hotel Tuzla, Mellain and the University of Tuzla are nearby, with a taxi stand right by."
+    },
+    "de": {
+      "tagline": "Komplett renoviertes 58-m²-Apartment in Stupine, Haus mit Aufzug.",
+      "description": "2022 renoviert, im dritten Stock, mit Balkon, Küche und Waschmaschine. Kostenlose Parkplätze rund ums Haus.",
+      "location": "Hotel Tuzla, Mellain und die Universität Tuzla sind in der Nähe, ein Taxistand direkt daneben."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Renoviran 2022.",
+      "Besplatan parking oko zgrade",
+      "Blizu Univerziteta i Mellaina"
+    ],
+    "en": [
+      "Renovated in 2022",
+      "Free parking around the building",
+      "Near the University and Mellain"
+    ],
+    "de": [
+      "2022 renoviert",
+      "Kostenlose Parkplätze",
+      "Nahe Universität und Mellain"
+    ]
+  },
+  "approx": true
+}

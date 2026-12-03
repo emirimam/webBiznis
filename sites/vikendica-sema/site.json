@@ -1,0 +1,60 @@
+{
+  "slug": "vikendica-sema",
+  "name": "Vikendica Sema",
+  "demo": true,
+  "accent": "#8a4b2a",
+  "city": "Jahorina",
+  "region": "jahorina",
+  "address": "Miloša Crnjanskog 56, Jahorina",
+  "phone": "+387 61 276 128",
+  "lat": 43.72671,
+  "lon": 18.57254,
+  "maxGuests": 12,
+  "amenities": [
+    "ski",
+    "fireplace",
+    "kitchen",
+    "terrace",
+    "garden",
+    "wifi",
+    "heating",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 2,
+  "text": {
+    "bs": {
+      "tagline": "Vikendica na Poljicama, desetak metara od nove šestosjedne žičare.",
+      "description": "Dva apartmana za po šest osoba, svaki s dnevnim boravkom i kaminom. Uz kuću su terasa, bašta i roštilj, a sa skijama se dolazi do vrata.",
+      "location": "Na Poljicama, uz šestosjednu žičaru. Do centra Jahorine je kratka vožnja."
+    },
+    "en": {
+      "tagline": "Chalet at Poljice, about ten metres from the new six-seat chairlift.",
+      "description": "Two apartments for six guests each, both with a living room and fireplace. Terrace, garden and barbecue, and you can ski right to the door.",
+      "location": "At Poljice, next to the six-seat chairlift. Jahorina centre is a short drive away."
+    },
+    "de": {
+      "tagline": "Chalet in Poljice, etwa zehn Meter vom neuen Sechser-Sessellift.",
+      "description": "Zwei Apartments für je sechs Gäste, jeweils mit Wohnzimmer und Kamin. Terrasse, Garten und Grill, Ski-in bis vor die Tür.",
+      "location": "In Poljice, direkt am Sechser-Sessellift. Das Zentrum von Jahorina ist eine kurze Fahrt entfernt."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "10 m od žičare Poljice",
+      "Dva apartmana s kaminom",
+      "Terasa, bašta i roštilj"
+    ],
+    "en": [
+      "10 m from the Poljice chairlift",
+      "Two apartments with fireplaces",
+      "Terrace, garden and barbecue"
+    ],
+    "de": [
+      "10 m vom Sessellift Poljice",
+      "Zwei Apartments mit Kamin",
+      "Terrasse, Garten und Grill"
+    ]
+  }
+}

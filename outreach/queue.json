@@ -1,0 +1,380 @@
+{
+  "_readme": "Red slanja za StartITi poruke. Dnevni zadatak šalje unose s današnjim datumom i statusom pending (6 dnevno, uvijek prije 20:00), pa mijenja status u sent/skipped. Rezerve se koriste kad neki broj nije na WhatsAppu ili za pripremu novih dana. Nikad ne pisati brojevima iz 'contacted' ni 'doNotContact'.",
+  "perDay": 6,
+  "contacted": [
+    "+387 61 636 636",
+    "+387 61 193 783",
+    "+387 62 311 463",
+    "+387 61 649 604",
+    "+387 61 944 061",
+    "+387 60 31 33 110",
+    "+387 63 039 891",
+    "+387 61 462 448",
+    "+387 66 749 844",
+    "+387 63 944 999"
+  ],
+  "doNotContact": [
+    "+387 62 311 463",
+    "+387 61 944 061"
+  ],
+  "queue": [
+    {
+      "date": "2026-12-03",
+      "slug": "eleven-elf",
+      "name": "Apartman Eleven-Elf",
+      "region": "Tuzla",
+      "phone": "+387 61 873 870",
+      "wa": "38761873870",
+      "link": "https://startiti-web.vercel.app/eleven-elf",
+      "source": "https://tztz.ba/ba/sobe-i-apartmani/eleven-elf-apartman-tuzla/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog vašeg apartmana Eleven-Elf.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Apartman na 11. spratu s balkonom prema starom gradu, dvije minute od pješačke zone, rijetkost je u Tuzli. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/eleven-elf",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "bjelasnica-na-stazi",
+      "name": "Apartman Bjelašnica Na stazi",
+      "region": "Bjelašnica",
+      "phone": "+387 61 230 074",
+      "wa": "38761230074",
+      "link": "https://startiti-web.vercel.app/bjelasnica-na-stazi",
+      "source": "https://olx.ba/artikal/36272954/apartman-bjelasnica-na-stazi/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog vašeg apartmana na stazi u Babinom Dolu.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Apartman s izlaskom direktno na stazu i vlastitom garažom skijaši ciljano traže, posebno sada u sezoni. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/bjelasnica-na-stazi",
+        "Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "vikendica-sema",
+      "name": "Vikendica Sema",
+      "region": "Jahorina",
+      "phone": "+387 61 276 128",
+      "wa": "38761276128",
+      "link": "https://startiti-web.vercel.app/vikendica-sema",
+      "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/vikendica-sema-o79",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Vikendice Sema na Jahorini.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Vikendica desetak metara od nove šestosjedne žičare na Poljicama je upravo ono što skijaši traže ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/vikendica-sema",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "apartman-sedam",
+      "name": "Apartman Sedam",
+      "region": "Tuzla",
+      "phone": "+387 61 814 331",
+      "wa": "38761814331",
+      "link": "https://startiti-web.vercel.app/apartman-sedam",
+      "source": "https://tztz.ba/ba/?page_id=16655",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Apartmana Sedam na Stupinama.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Renoviran apartman s liftom i besplatnim parkingom, blizu Univerziteta i Mellaina, odgovara i porodicama i poslovnim gostima. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-sedam",
+        "Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "apartman-kalaba",
+      "name": "Apartman Kalaba",
+      "region": "Tuzla",
+      "phone": "+387 61 744 033",
+      "wa": "38761744033",
+      "link": "https://startiti-web.vercel.app/apartman-kalaba",
+      "source": "https://tztz.ba/ba/sobe-i-apartmani/apartman-kalaba/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Apartmana Kalaba.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Vlastiti ulaz, dvorište s roštiljem i parking pod nadzorom su ono što porodice i gosti iz dijaspore traže u Tuzli. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-kalaba",
+        "Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "apartman-hobbit",
+      "name": "Apartman Hobbit",
+      "region": "Bjelašnica",
+      "phone": "+387 64 424 2450",
+      "wa": "387644242450",
+      "link": "https://startiti-web.vercel.app/apartman-hobbit",
+      "source": "https://olx.ba/artikal/31481497/apartman-hobbit-bjelasnica-babin-do/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Apartmana Hobbit na Bjelašnici.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Ocjena 10 od gostiju, kamin i pogled na staze iz Babinog Dola zaslužuju i vlastitu stranicu. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-hobbit",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "pansion-umoljani",
+      "name": "Pansion Umoljani",
+      "region": "Bjelašnica",
+      "phone": "+387 61 228 142",
+      "wa": "38761228142",
+      "link": "https://startiti-web.vercel.app/pansion-umoljani",
+      "source": "https://mbv.ba/en/selo/umoljani-en/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Pansiona Umoljani.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Gosti vas na Bookingu hvale zbog domaće večere i bogatog doručka, uz ocjenu 9,2 iz 156 recenzija. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/pansion-umoljani",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "planinska-kuca-marija",
+      "name": "Planinska kuća Marija",
+      "region": "Jahorina",
+      "phone": "+387 65 715 419",
+      "wa": "38765715419",
+      "link": "https://startiti-web.vercel.app/planinska-kuca-marija",
+      "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/planinska-kuca-marija-o293",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Planinske kuće Marija na Jahorini.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Gosti vas hvale zbog lokacije pedesetak metara od staze i toplih apartmana s kaminom. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/planinska-kuca-marija",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "ana-m-jahorina",
+      "name": "Planinska kuća Ana M",
+      "region": "Jahorina",
+      "phone": "+387 66 189 084",
+      "wa": "38766189084",
+      "link": "https://startiti-web.vercel.app/ana-m-jahorina",
+      "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/planinska-kuća-ana-m-jahorina-o264",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Planinske kuće Ana M na Jahorini.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Kuća na samoj stazi povezanoj s Poljicama, za devet gostiju, upravo je ono što porodice traže ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/ana-m-jahorina",
+        "Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "mellain-pogled",
+      "name": "Luxury Apartment with a stunning view (Mellain)",
+      "region": "Tuzla",
+      "phone": "+387 61 945 340",
+      "wa": "38761945340",
+      "link": "https://startiti-web.vercel.app/mellain-pogled",
+      "source": "https://tztz.ba/ba/sobe-i-apartmani/luxury-apartment-with-a-stunning-view/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog vašeg apartmana s pogledom u Mellainu.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Ocjena 4,98 na Airbnbu i panoramski balkon na 14. spratu govore sami za sebe. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/mellain-pogled",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "apartman-dami",
+      "name": "Apartman DAMi",
+      "region": "Tuzla",
+      "phone": "+387 61 428 177",
+      "wa": "38761428177",
+      "link": "https://startiti-web.vercel.app/apartman-dami",
+      "source": "https://tztz.ba/ba/sobe-i-apartmani/apartman-dami/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Apartmana DAMi.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Novi apartman s liftom i garažom u zgradi, blizu Panonskih jezera i Mejdana, gostima je lako preporučiti. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-dami",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "koliba-umoljani",
+      "name": "Koliba Umoljani",
+      "region": "Bjelašnica",
+      "phone": "+387 61 511 323",
+      "wa": "38761511323",
+      "link": "https://startiti-web.vercel.app/koliba-umoljani",
+      "source": "https://mbv.ba/en/selo/umoljani-en/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Kolibe Umoljani.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,3 iz 191 recenzije i pogled preko doline Umoljana pokazuju koliko vas gosti cijene. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/koliba-umoljani",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "na-krovu-svijeta",
+      "name": "Na krovu svijeta",
+      "region": "Bjelašnica",
+      "phone": "+387 61 387 188",
+      "wa": "38761387188",
+      "link": "https://startiti-web.vercel.app/na-krovu-svijeta",
+      "source": "https://mbv.ba/en/selo/lukomir-en/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog vašeg smještaja Na krovu svijeta u Lukomiru.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,6 i sobe s kaminom u Lukomiru, najvišem selu Bjelašnice, priča je koju gosti žele pročitati. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/na-krovu-svijeta",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "vucko-417",
+      "name": "Vučko apartman 417",
+      "region": "Jahorina",
+      "phone": "+387 65 285 050",
+      "wa": "38765285050",
+      "link": "https://startiti-web.vercel.app/vucko-417",
+      "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/vučko-apartman-417-o102",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog apartmana 417 u Vučku na Jahorini.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Apartman s pogledom na stazu, pedesetak metara od centra Jahorine, skijaši traže upravo ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/vucko-417",
+        "Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "apartmani-etno",
+      "name": "Apartmani Etno",
+      "region": "Jahorina",
+      "phone": "+387 65 532 398",
+      "wa": "38765532398",
+      "link": "https://startiti-web.vercel.app/apartmani-etno",
+      "source": "https://jahorina-etno.com/smjestaj/",
+      "status": "pending",
+      "sentAt": "",
+      "note": "",
+      "bubbles": [
+        "Dobar dan!",
+        "Javljam se zbog Apartmana Etno na Jahorini.",
+        "Ja sam Emir iz Udruženja mladih StartITi. Pedesetak metara od žičare na Poljicama, s vlastitim restoranom i iznajmljivanjem ski opreme, nudite više od smještaja. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartmani-etno",
+        "Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.",
+        "Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno."
+      ]
+    }
+  ],
+  "spares": [
+    {
+      "name": "Apartmani Sjenjak Prestige",
+      "region": "Tuzla",
+      "phone": "+387 61 333 222",
+      "source": "https://tztz.ba/ba/sobe-i-apartmani/apartmani-sjenjak-prestige-tuzla/",
+      "note": "4 jedinice; parking + 2 garaže, velika terasa; 1,7 km od centra, 700 m od jezera"
+    },
+    {
+      "name": "Apartman Slatina",
+      "region": "Tuzla",
+      "phone": "+387 61 282 633",
+      "source": "https://tztz.ba/ba/?page_id=19654",
+      "note": "2+2 gosta, 5 min hoda do Panonskih jezera"
+    },
+    {
+      "name": "Vikendica Bjelašnica (Lukavac)",
+      "region": "Bjelašnica",
+      "phone": "+387 61 174 685",
+      "source": "https://olx.ba/artikal/45197082",
+      "note": "90 m², 2021, kamin; 8 km asfalta od ski centra; za NG zauzeta"
+    },
+    {
+      "name": "Apartmani Bjelašnica (kod restorana Staza)",
+      "region": "Bjelašnica",
+      "phone": "+387 61 257 471",
+      "source": "https://olx.ba/artikal/50734660",
+      "note": "30 m od staze; oglas neaktivan (cijene 2024)"
+    },
+    {
+      "name": "Kuća Čakar",
+      "region": "Jahorina",
+      "phone": "+381 63 723 0532",
+      "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/kuća-čakar-o98",
+      "note": "2 jedinice za dvije porodice, Šator"
+    },
+    {
+      "name": "Vikendica Jahorinka",
+      "region": "Jahorina",
+      "phone": "+387 60 305 5031",
+      "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/jahorinka-o104",
+      "note": "ski-in/ski-out uz stazu Šator; ima WordPress blog"
+    },
+    {
+      "name": "Apartman B&D",
+      "region": "Tuzla",
+      "phone": "+387 61 937 421",
+      "source": "https://tztz.ba/ba/sobe-i-apartmani/",
+      "note": "Stupine B8, možda isti vlasnik kao Sedam (provjeri)"
+    },
+    {
+      "name": "Bobića Konak",
+      "region": "Bjelašnica",
+      "phone": "+387 61 608 616",
+      "source": "https://mbv.ba/en/selo/lukomir-en/",
+      "note": "Lukomir"
+    }
+  ]
+}

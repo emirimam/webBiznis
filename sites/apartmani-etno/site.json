@@ -1,0 +1,60 @@
+{
+  "slug": "apartmani-etno",
+  "name": "Apartmani Etno",
+  "demo": true,
+  "accent": "#8c5a2b",
+  "city": "Jahorina",
+  "region": "jahorina",
+  "address": "Miloša Crnjanskog 141, Jahorina",
+  "phone": "+387 65 532 398",
+  "lat": 43.7316,
+  "lon": 18.563,
+  "maxGuests": 6,
+  "amenities": [
+    "ski",
+    "restaurant",
+    "parking",
+    "wifi",
+    "kitchen",
+    "balcony",
+    "terrace",
+    "heating"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 0,
+  "text": {
+    "bs": {
+      "tagline": "Mala vila s dva apartmana i vlastitim restoranom, pedesetak metara od žičare Poljice.",
+      "description": "Gosti na Bookingu daju ocjenu 10 i ističu odličnu lokaciju. U prizemlju je restoran i pizzeria Etno s polupansionom ili punim pansionom, a tu su i iznajmljivanje ski opreme i motornih sanki.",
+      "location": "Na platou Šator, uz Hotel Šator. Vlastiti parking se redovno čisti od snijega."
+    },
+    "en": {
+      "tagline": "A small villa with two apartments and its own restaurant, about 50 m from the Poljice chairlift.",
+      "description": "Rated 10 by recent Booking guests, who highlight the location. The ground-floor restaurant and pizzeria Etno offers half or full board, plus ski and snowmobile hire.",
+      "location": "On the Šator plateau, next to Hotel Šator. The private parking is regularly cleared of snow."
+    },
+    "de": {
+      "tagline": "Kleine Villa mit zwei Apartments und eigenem Restaurant, etwa 50 m vom Sessellift Poljice.",
+      "description": "Bei Booking mit 10 bewertet, Gäste loben die Lage. Restaurant und Pizzeria Etno im Erdgeschoss mit Halb- oder Vollpension, dazu Ski- und Schneemobilverleih.",
+      "location": "Auf dem Plateau Šator, neben dem Hotel Šator. Der eigene Parkplatz wird regelmäßig geräumt."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "50 m do žičare Poljice",
+      "Restoran i polupansion",
+      "Ski i motorne sanke na licu mjesta"
+    ],
+    "en": [
+      "50 m to the Poljice lift",
+      "Restaurant and half board",
+      "Ski and snowmobile hire on site"
+    ],
+    "de": [
+      "50 m zum Lift Poljice",
+      "Restaurant und Halbpension",
+      "Ski- und Schneemobilverleih"
+    ]
+  }
+}

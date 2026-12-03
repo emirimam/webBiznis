@@ -1,0 +1,62 @@
+{
+  "slug": "ana-m-jahorina",
+  "name": "Planinska kuća Ana M",
+  "demo": true,
+  "accent": "#2e5e4e",
+  "city": "Jahorina",
+  "region": "jahorina",
+  "address": "Jahorina, Poljice",
+  "phone": "+387 66 189 084",
+  "lat": 43.727,
+  "lon": 18.572,
+  "maxGuests": 9,
+  "amenities": [
+    "ski",
+    "fireplace",
+    "parking",
+    "wifi",
+    "kitchen",
+    "washer",
+    "towels",
+    "heating",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 1,
+  "text": {
+    "bs": {
+      "tagline": "Planinska kuća na samoj stazi povezanoj sa stazom Poljice.",
+      "description": "Tri spavaće sobe sa po tri ležaja, kamin, mašina za suđe i veš i besplatan privatni parking. Na stazi uz kuću je i noćno skijanje.",
+      "location": "Oko kilometar od centra Jahorine. Prodavnica, pekara, kafići i ski servis su 30 do 100 metara od kuće, a na Poljicama su gondola, žičara i ski vrtić."
+    },
+    "en": {
+      "tagline": "Mountain house right on a slope linked to the Poljice run.",
+      "description": "Three bedrooms with three beds each, a fireplace, dishwasher, washing machine and free private parking. Night skiing runs on the slope by the house.",
+      "location": "About 1 km from Jahorina centre. Shop, bakery, cafés and ski rental are 30 to 100 m away; Poljice has a gondola, chairlift and ski kindergarten."
+    },
+    "de": {
+      "tagline": "Berghaus direkt an einer Piste mit Anschluss an Poljice.",
+      "description": "Drei Schlafzimmer mit je drei Betten, Kamin, Geschirrspüler, Waschmaschine und kostenloser Privatparkplatz. Auf der Piste am Haus gibt es Nachtskilauf.",
+      "location": "Etwa 1 km vom Zentrum. Laden, Bäckerei, Cafés und Skiverleih 30 bis 100 m entfernt; in Poljice Gondel, Sessellift und Skikindergarten."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Ski-in/ski-out",
+      "Za do 9 gostiju",
+      "Kamin i noćno skijanje"
+    ],
+    "en": [
+      "Ski-in/ski-out",
+      "Up to 9 guests",
+      "Fireplace and night skiing"
+    ],
+    "de": [
+      "Ski-in/Ski-out",
+      "Bis zu 9 Gäste",
+      "Kamin und Nachtskilauf"
+    ]
+  },
+  "approx": true
+}

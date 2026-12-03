@@ -11,7 +11,7 @@
       nights: function (n) { return n + (n === 1 ? " noćenje" : " noćenja"); },
       msg: "Pozdrav! Zanima me {name} od {a} do {b} ({n}), broj gostiju: {g}. Je li slobodno?",
       walk: "pješice", drive: "autom", min: "min",
-      landmarks: { lakes: "Panonska jezera", square: "Trg slobode i Stari grad", airport: "Međunarodni aerodrom Tuzla" },
+      landmarks: { lakes: "Panonska jezera", square: "Trg slobode i Stari grad", airport: "Međunarodni aerodrom Tuzla", jahCentre: "Centar Jahorine", poljice: "Žičara Poljice", sarajevo: "Baščaršija, Sarajevo", sjjAirport: "Aerodrom Sarajevo", babinDo: "Ski centar Babin Do", igman: "Igman, Veliko polje" },
       rooms: ["Dnevni boravak", "Spavaća soba", "Kuhinja", "Detalj", "Spavaća soba"],
       illus: "Fotografije su ilustracija. Ovdje idu fotografije vašeg apartmana.",
       notice: "Ovo je demo stranica pripremljena za {name}.", how: "Kako ovo funkcioniše",
@@ -28,7 +28,7 @@
       nights: function (n) { return n + (n === 1 ? " night" : " nights"); },
       msg: "Hello! I'm interested in {name} from {a} to {b} ({n}), guests: {g}. Is it available?",
       walk: "on foot", drive: "by car", min: "min",
-      landmarks: { lakes: "Pannonian salt lakes", square: "Freedom Square and Old Town", airport: "Tuzla International Airport" },
+      landmarks: { lakes: "Pannonian salt lakes", square: "Freedom Square and Old Town", airport: "Tuzla International Airport", jahCentre: "Jahorina centre", poljice: "Poljice chairlift", sarajevo: "Baščaršija, Sarajevo", sjjAirport: "Sarajevo Airport", babinDo: "Babin Do ski centre", igman: "Igman, Veliko polje" },
       rooms: ["Living room", "Bedroom", "Kitchen", "Detail", "Bedroom"],
       illus: "Photos are placeholders. Your apartment's photos go here.",
       notice: "This is a demo page prepared for {name}.", how: "How this works",
@@ -45,7 +45,7 @@
       nights: function (n) { return n + (n === 1 ? " Nacht" : " Nächte"); },
       msg: "Hallo! Ich interessiere mich für {name} vom {a} bis {b} ({n}), Gäste: {g}. Ist es frei?",
       walk: "zu Fuß", drive: "mit dem Auto", min: "Min.",
-      landmarks: { lakes: "Pannonische Salzseen", square: "Freiheitsplatz und Altstadt", airport: "Flughafen Tuzla" },
+      landmarks: { lakes: "Pannonische Salzseen", square: "Freiheitsplatz und Altstadt", airport: "Flughafen Tuzla", jahCentre: "Zentrum Jahorina", poljice: "Sessellift Poljice", sarajevo: "Baščaršija, Sarajevo", sjjAirport: "Flughafen Sarajevo", babinDo: "Skizentrum Babin Do", igman: "Igman, Veliko polje" },
       rooms: ["Wohnzimmer", "Schlafzimmer", "Küche", "Detail", "Schlafzimmer"],
       illus: "Die Fotos sind Platzhalter. Hier kommen die Fotos Ihrer Wohnung hin.",
       notice: "Dies ist eine Demo-Seite für {name}.", how: "So funktioniert es",
@@ -66,11 +66,14 @@
     playground: ["ti-horse-toy", "Dječije igralište", "Kids' playground", "Spielplatz"],
     lift: ["ti-elevator", "Lift", "Elevator", "Aufzug"],
     accessible: ["ti-wheelchair", "Pristup za invalidska kolica", "Wheelchair access", "Barrierefrei"],
-    view: ["ti-building-skyscraper", "Pogled na grad", "City view", "Stadtblick"],
+    view: ["ti-eye", "Lijep pogled", "Great view", "Schöne Aussicht"],
     shuttle: ["ti-plane-departure", "Prevoz do aerodroma", "Airport shuttle", "Flughafentransfer"],
     family: ["ti-users", "Pogodno za porodice", "Family friendly", "Familienfreundlich"],
     towels: ["ti-bath", "Peškiri i pribor", "Towels and toiletries", "Handtücher und Pflegeartikel"],
-    heating: ["ti-temperature", "Grijanje", "Heating", "Heizung"]
+    heating: ["ti-temperature", "Grijanje", "Heating", "Heizung"],
+    ski: ["ti-snowflake", "Blizu ski staze", "Close to the ski slopes", "Nahe der Skipiste"],
+    fireplace: ["ti-flame", "Kamin", "Fireplace", "Kamin"],
+    restaurant: ["ti-tools-kitchen-2", "Restoran u objektu", "On-site restaurant", "Restaurant im Haus"]
   };
   var LI = { bs: 1, en: 2, de: 3 };
   var MONTHS = {
