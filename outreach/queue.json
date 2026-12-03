@@ -11,11 +11,15 @@
     "+387 63 039 891",
     "+387 61 462 448",
     "+387 66 749 844",
-    "+387 63 944 999"
+    "+387 63 944 999",
+    "+387 61 873 870",
+    "+387 61 230 074",
+    "+387 61 276 128"
   ],
   "doNotContact": [
     "+387 62 311 463",
-    "+387 61 944 061"
+    "+387 61 944 061",
+    "+387 61 873 870"
   ],
   "queue": [
     {
@@ -27,9 +31,9 @@
       "wa": "38761873870",
       "link": "https://startiti-web.vercel.app/eleven-elf",
       "source": "https://tztz.ba/ba/sobe-i-apartmani/eleven-elf-apartman-tuzla/",
-      "status": "pending",
-      "sentAt": "",
-      "note": "",
+      "status": "sent",
+      "sentAt": "3.12. 09:00",
+      "note": "Odgovor 09:02: izdali apartman na duži period (odbio)",
       "bubbles": [
         "Dobar dan!",
         "Javljam se zbog vašeg apartmana Eleven-Elf.",
@@ -47,8 +51,8 @@
       "wa": "38761230074",
       "link": "https://startiti-web.vercel.app/bjelasnica-na-stazi",
       "source": "https://olx.ba/artikal/36272954/apartman-bjelasnica-na-stazi/",
-      "status": "pending",
-      "sentAt": "",
+      "status": "sent",
+      "sentAt": "3.12. 09:09",
       "note": "",
       "bubbles": [
         "Dobar dan!",
@@ -67,8 +71,8 @@
       "wa": "38761276128",
       "link": "https://startiti-web.vercel.app/vikendica-sema",
       "source": "https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/vikendica-sema-o79",
-      "status": "pending",
-      "sentAt": "",
+      "status": "sent",
+      "sentAt": "3.12. 09:19",
       "note": "",
       "bubbles": [
         "Dobar dan!",
