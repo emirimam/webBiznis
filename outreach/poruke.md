@@ -241,7 +241,7 @@ Izvor broja: https://tztz.ba/ba/?page_id=16655
 >
 > Javljam se zbog Apartmana Sedam na Stupinama.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Renoviran apartman s liftom i besplatnim parkingom, blizu Univerziteta i Mellaina, odgovara i porodicama i poslovnim gostima. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-sedam
+> Ja sam Emir iz Udruženja mladih StartITi. Renoviran apartman s liftom i besplatnim parkingom, blizu Univerziteta i Mellaina, odgovara i porodicama i poslovnim gostima. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-sedam
 >
 > Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
 >
@@ -253,7 +253,7 @@ Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/apartman-kalaba/
 >
 > Javljam se zbog Apartmana Kalaba.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Vlastiti ulaz, dvorište s roštiljem i parking pod nadzorom su ono što porodice i gosti iz dijaspore traže u Tuzli. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-kalaba
+> Ja sam Emir iz Udruženja mladih StartITi. Vlastiti ulaz, dvorište s roštiljem i parking pod nadzorom su ono što porodice i gosti iz dijaspore traže u Tuzli. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-kalaba
 >
 > Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
 >
@@ -265,7 +265,7 @@ Izvor broja: https://olx.ba/artikal/31481497/apartman-hobbit-bjelasnica-babin-do
 >
 > Javljam se zbog Apartmana Hobbit na Bjelašnici.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 10 od gostiju, kamin i pogled na staze iz Babinog Dola zaslužuju i vlastitu stranicu. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-hobbit
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 10 od gostiju, kamin i pogled na staze iz Babinog Dola zaslužuju i vlastitu stranicu. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-hobbit
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -277,7 +277,7 @@ Izvor broja: https://mbv.ba/en/selo/umoljani-en/
 >
 > Javljam se zbog Pansiona Umoljani.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Gosti vas na Bookingu hvale zbog domaće večere i bogatog doručka, uz ocjenu 9,2 iz 156 recenzija. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/pansion-umoljani
+> Ja sam Emir iz Udruženja mladih StartITi. Gosti vas na Bookingu hvale zbog domaće večere i bogatog doručka, uz ocjenu 9,2 iz 156 recenzija. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/pansion-umoljani
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -289,7 +289,7 @@ Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/planin
 >
 > Javljam se zbog Planinske kuće Marija na Jahorini.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Gosti vas hvale zbog lokacije pedesetak metara od staze i toplih apartmana s kaminom. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/planinska-kuca-marija
+> Ja sam Emir iz Udruženja mladih StartITi. Gosti vas hvale zbog lokacije pedesetak metara od staze i toplih apartmana s kaminom. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/planinska-kuca-marija
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -301,7 +301,7 @@ Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/planin
 >
 > Javljam se zbog Planinske kuće Ana M na Jahorini.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Kuća na samoj stazi povezanoj s Poljicama, za devet gostiju, upravo je ono što porodice traže ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/ana-m-jahorina
+> Ja sam Emir iz Udruženja mladih StartITi. Kuća na samoj stazi povezanoj s Poljicama, za devet gostiju, upravo je ono što porodice traže ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/ana-m-jahorina
 >
 > Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
 >
@@ -315,7 +315,7 @@ Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/luxury-apartment-with-a-stunnin
 >
 > Javljam se zbog vašeg apartmana s pogledom u Mellainu.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 4,98 na Airbnbu i panoramski balkon na 14. spratu govore sami za sebe. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/mellain-pogled
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 4,98 na Airbnbu i panoramski balkon na 14. spratu govore sami za sebe. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/mellain-pogled
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -327,7 +327,7 @@ Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/apartman-dami/
 >
 > Javljam se zbog Apartmana DAMi.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Novi apartman s liftom i garažom u zgradi, blizu Panonskih jezera i Mejdana, gostima je lako preporučiti. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartman-dami
+> Ja sam Emir iz Udruženja mladih StartITi. Novi apartman s liftom i garažom u zgradi, blizu Panonskih jezera i Mejdana, gostima je lako preporučiti. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-dami
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -339,7 +339,7 @@ Izvor broja: https://mbv.ba/en/selo/umoljani-en/
 >
 > Javljam se zbog Kolibe Umoljani.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,3 iz 191 recenzije i pogled preko doline Umoljana pokazuju koliko vas gosti cijene. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/koliba-umoljani
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,3 iz 191 recenzije i pogled preko doline Umoljana pokazuju koliko vas gosti cijene. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/koliba-umoljani
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -351,7 +351,7 @@ Izvor broja: https://mbv.ba/en/selo/lukomir-en/
 >
 > Javljam se zbog vašeg smještaja Na krovu svijeta u Lukomiru.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,6 i sobe s kaminom u Lukomiru, najvišem selu Bjelašnice, priča je koju gosti žele pročitati. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/na-krovu-svijeta
+> Ja sam Emir iz Udruženja mladih StartITi. Ocjena 9,6 i sobe s kaminom u Lukomiru, najvišem selu Bjelašnice, priča je koju gosti žele pročitati. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/na-krovu-svijeta
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
@@ -363,7 +363,7 @@ Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/vučko
 >
 > Javljam se zbog apartmana 417 u Vučku na Jahorini.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Apartman s pogledom na stazu, pedesetak metara od centra Jahorine, skijaši traže upravo ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/vucko-417
+> Ja sam Emir iz Udruženja mladih StartITi. Apartman s pogledom na stazu, pedesetak metara od centra Jahorine, skijaši traže upravo ove sezone. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/vucko-417
 >
 > Gosti tako vide slobodne termine i šalju upit direktno vama na WhatsApp, bez posrednika.
 >
@@ -375,7 +375,7 @@ Izvor broja: https://jahorina-etno.com/smjestaj/
 >
 > Javljam se zbog Apartmana Etno na Jahorini.
 >
-> Ja sam Emir iz Udruženja mladih StartITi. Pedesetak metara od žičare na Poljicama, s vlastitim restoranom i iznajmljivanjem ski opreme, nudite više od smještaja. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://startiti-web.vercel.app/apartmani-etno
+> Ja sam Emir iz Udruženja mladih StartITi. Pedesetak metara od žičare na Poljicama, s vlastitim restoranom i iznajmljivanjem ski opreme, nudite više od smještaja. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartmani-etno
 >
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
