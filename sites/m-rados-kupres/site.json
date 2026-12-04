@@ -1,0 +1,61 @@
+{
+  "slug": "m-rados-kupres",
+  "name": "Apartmani M-Radoš",
+  "demo": true,
+  "accent": "#5b6b3a",
+  "city": "Kupres",
+  "region": "kupres",
+  "address": "Put Kraljice Katarine 5, Kupres",
+  "phone": "+387 63 908 154",
+  "lat": 43.9906,
+  "lon": 17.28,
+  "maxGuests": 6,
+  "amenities": [
+    "parking",
+    "wifi",
+    "kitchen",
+    "terrace",
+    "garden",
+    "heating",
+    "ski",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 10,
+  "text": {
+    "bs": {
+      "tagline": "Dva odvojena apartmana u Kupresu, s vlastitim parkingom, dvorištem i terasom.",
+      "description": "Jednosoban i dvosoban apartman, svaki sa svojom kuhinjom, dnevnim boravkom i kupatilom. WiFi i TV. Za točan kapacitet najbolje je pitati domaćina.",
+      "location": "U Kupresu, na Putu Kraljice Katarine, blizu centra i ski terena."
+    },
+    "en": {
+      "tagline": "Two separate apartments in Kupres, with private parking, a yard and a terrace.",
+      "description": "A one-bedroom and a two-bedroom apartment, each with its own kitchen, living area and bathroom. WiFi and TV. For the exact capacity, ask the host.",
+      "location": "In Kupres, on Put Kraljice Katarine, near the centre and the ski areas."
+    },
+    "de": {
+      "tagline": "Zwei separate Apartments in Kupres, mit eigenem Parkplatz, Hof und Terrasse.",
+      "description": "Ein Ein- und ein Zwei-Zimmer-Apartment, jedes mit eigener Küche, Wohnbereich und Bad. WLAN und TV. Die genaue Kapazität erfragen Sie am besten beim Gastgeber.",
+      "location": "In Kupres, in der Put Kraljice Katarine, nahe Zentrum und Skigebieten."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Dvije odvojene jedinice",
+      "Vlastiti parking i dvorište",
+      "Terasa uz apartman"
+    ],
+    "en": [
+      "Two separate units",
+      "Private parking and a yard",
+      "A terrace by the apartment"
+    ],
+    "de": [
+      "Zwei separate Einheiten",
+      "Eigener Parkplatz und Hof",
+      "Terrasse am Apartment"
+    ]
+  },
+  "approx": true
+}

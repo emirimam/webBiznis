@@ -1,0 +1,61 @@
+{
+  "slug": "snjezna-kraljica-vlasic",
+  "name": "Apartmani Snježna kraljica",
+  "demo": true,
+  "accent": "#3b5b8c",
+  "city": "Vlašić",
+  "region": "vlasic",
+  "address": "Babanovac, Vlašić",
+  "phone": "+387 61 816 131",
+  "lat": 44.3075,
+  "lon": 17.5795,
+  "maxGuests": 7,
+  "amenities": [
+    "parking",
+    "wifi",
+    "kitchen",
+    "terrace",
+    "heating",
+    "ski",
+    "family",
+    "towels"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 8,
+  "text": {
+    "bs": {
+      "tagline": "Dva apartmana na dvije etaže u Babanovcu, svaki sa svojom terasom i gradelama.",
+      "description": "Jedinice za šest i sedam gostiju, svaka s vlastitom kuhinjom i kupatilom. Centralno grijanje, WiFi i parking. Možete uzeti jedan apartman ili oba.",
+      "location": "U Babanovcu, blizu skijaške staze."
+    },
+    "en": {
+      "tagline": "Two split-level apartments in Babanovac, each with its own terrace and grill.",
+      "description": "Units for six and seven guests, each with its own kitchen and bathroom. Central heating, WiFi and parking. Take one apartment or both.",
+      "location": "In Babanovac, close to the ski slope."
+    },
+    "de": {
+      "tagline": "Zwei Maisonette-Apartments in Babanovac, jedes mit eigener Terrasse und Grill.",
+      "description": "Einheiten für sechs und sieben Gäste, jede mit eigener Küche und Bad. Zentralheizung, WLAN und Parkplatz. Ein Apartment oder beide.",
+      "location": "In Babanovac, nahe der Skipiste."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Dva apartmana, 6 i 7 gostiju",
+      "Terasa s gradelama po jedinici",
+      "Blizu staze u Babanovcu"
+    ],
+    "en": [
+      "Two apartments, 6 and 7 guests",
+      "A terrace with a grill per unit",
+      "Close to the Babanovac slope"
+    ],
+    "de": [
+      "Zwei Apartments, 6 und 7 Gäste",
+      "Terrasse mit Grill pro Einheit",
+      "Nahe der Piste in Babanovac"
+    ]
+  },
+  "approx": true
+}

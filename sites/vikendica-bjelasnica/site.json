@@ -1,0 +1,62 @@
+{
+  "slug": "vikendica-bjelasnica",
+  "name": "Vikendica Bjelašnica",
+  "demo": true,
+  "accent": "#4a6b3f",
+  "city": "Bjelašnica",
+  "region": "bjelasnica",
+  "address": "Bjelašnica",
+  "phone": "+387 61 174 685",
+  "lat": 43.7,
+  "lon": 18.26,
+  "maxGuests": 8,
+  "amenities": [
+    "fireplace",
+    "parking",
+    "wifi",
+    "kitchen",
+    "terrace",
+    "heating",
+    "ski",
+    "family",
+    "view"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 14,
+  "text": {
+    "bs": {
+      "tagline": "Vikendica od 90 m², građena 2021., s kaminom i asfaltom do vrata.",
+      "description": "Nova vikendica za društvo i porodice, s kaminom za zimske večeri i kuhinjom. Do ski centra Bjelašnica je oko 8 kilometara asfaltnog puta.",
+      "location": "Na Bjelašnici, dovoljno blizu staza a ipak na miru."
+    },
+    "en": {
+      "tagline": "A 90 m² cottage built in 2021, with a fireplace and asphalt right up to the door.",
+      "description": "A new cottage for groups and families, with a fireplace for winter evenings and a kitchen. The Bjelašnica ski centre is about 8 km of asphalt road away.",
+      "location": "On Bjelašnica, close enough to the slopes and still quiet."
+    },
+    "de": {
+      "tagline": "90-m²-Ferienhaus von 2021, mit Kamin und Asphalt bis zur Tür.",
+      "description": "Neues Ferienhaus für Gruppen und Familien, mit Kamin für Winterabende und Küche. Zum Skizentrum Bjelašnica sind es etwa 8 km Asphaltstraße.",
+      "location": "Auf der Bjelašnica, nah an den Pisten und doch ruhig."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Građena 2021.",
+      "Kamin za zimske večeri",
+      "8 km asfalta do ski centra"
+    ],
+    "en": [
+      "Built in 2021",
+      "A fireplace for winter evenings",
+      "8 km of asphalt to the ski centre"
+    ],
+    "de": [
+      "Baujahr 2021",
+      "Kamin für Winterabende",
+      "8 km Asphalt zum Skizentrum"
+    ]
+  },
+  "approx": true
+}

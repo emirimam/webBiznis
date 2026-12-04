@@ -1,0 +1,62 @@
+{
+  "slug": "apartman-aby",
+  "name": "Apartman Aby",
+  "demo": true,
+  "accent": "#4a5b6b",
+  "city": "Bjelašnica",
+  "region": "bjelasnica",
+  "address": "Babin Do, Bjelašnica",
+  "phone": "+387 61 961 504",
+  "lat": 43.7195,
+  "lon": 18.2845,
+  "maxGuests": 7,
+  "amenities": [
+    "ski",
+    "fireplace",
+    "parking",
+    "wifi",
+    "kitchen",
+    "balcony",
+    "heating",
+    "family",
+    "view"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 9,
+  "text": {
+    "bs": {
+      "tagline": "130 m² na dvije etaže u Babinom Dolu, oko 250 metara od glavne staze.",
+      "description": "Tri spavaće sobe, dva kupatila i dnevni boravak s kaminom, uz kuhinju s trpezarijom i balkon. U prizemlju je zajednička ostava za skijašku opremu, a parking ispred zgrade je besplatan.",
+      "location": "U Babinom Dolu, nadomak staza i ski centra Bjelašnica."
+    },
+    "en": {
+      "tagline": "130 m² on two levels in Babin Do, about 250 m from the main slope.",
+      "description": "Three bedrooms, two bathrooms and a living room with a fireplace, plus a kitchen-diner and a balcony. Shared ski-equipment storage on the ground floor, and free parking in front of the building.",
+      "location": "In Babin Do, right by the Bjelašnica slopes and ski centre."
+    },
+    "de": {
+      "tagline": "130 m² auf zwei Ebenen in Babin Do, etwa 250 m von der Hauptpiste.",
+      "description": "Drei Schlafzimmer, zwei Bäder und ein Wohnzimmer mit Kamin, dazu Wohnküche und Balkon. Gemeinsamer Skiraum im Erdgeschoss, kostenloser Parkplatz vor dem Haus.",
+      "location": "In Babin Do, direkt an den Pisten und am Skizentrum Bjelašnica."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "130 m² na dvije etaže",
+      "Ostava za skijašku opremu",
+      "Oko 250 m do glavne staze"
+    ],
+    "en": [
+      "130 m² on two levels",
+      "Ski-equipment storage",
+      "About 250 m to the main slope"
+    ],
+    "de": [
+      "130 m² auf zwei Ebenen",
+      "Skiraum im Haus",
+      "Etwa 250 m zur Hauptpiste"
+    ]
+  },
+  "approx": true
+}

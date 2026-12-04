@@ -1,0 +1,60 @@
+{
+  "slug": "kiki-vlasic",
+  "name": "Apartmani KiKi Vlašić",
+  "demo": true,
+  "accent": "#2f6b5f",
+  "city": "Vlašić",
+  "region": "vlasic",
+  "address": "Kukotnica, Babanovac, Vlašić",
+  "phone": "+387 61 700 015",
+  "lat": 44.306338,
+  "lon": 17.578361,
+  "maxGuests": 5,
+  "amenities": [
+    "parking",
+    "wifi",
+    "kitchen",
+    "heating",
+    "ski",
+    "family",
+    "towels",
+    "balcony"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 6,
+  "text": {
+    "bs": {
+      "tagline": "Dvosoban apartman u srcu Babanovca, s osiguranim parkingom ispred objekta.",
+      "description": "35 m² za do pet gostiju, grijanje na struju s termostatom 24 sata, WiFi i kablovska. Ljubimci su dobrodošli. Prijava od 14 sati, minimalno dvije noći.",
+      "location": "Na raskrsnici Dolina panjeva – Kukotnica – Eko fis, u samom središtu Babanovca."
+    },
+    "en": {
+      "tagline": "Two-room apartment in the heart of Babanovac, with parking right in front.",
+      "description": "35 m² for up to five guests, thermostat-controlled electric heating around the clock, WiFi and cable TV. Pets are welcome. Check-in from 2 pm, two nights minimum.",
+      "location": "At the Dolina panjeva – Kukotnica – Eko fis junction, right in the centre of Babanovac."
+    },
+    "de": {
+      "tagline": "Zwei-Zimmer-Apartment im Herzen von Babanovac, mit Parkplatz direkt davor.",
+      "description": "35 m² für bis zu fünf Gäste, thermostatgesteuerte Elektroheizung rund um die Uhr, WLAN und Kabel-TV. Haustiere willkommen. Anreise ab 14 Uhr, mindestens zwei Nächte.",
+      "location": "An der Kreuzung Dolina panjeva – Kukotnica – Eko fis, mitten in Babanovac."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Parking ispred objekta",
+      "Ljubimci dobrodošli",
+      "U središtu Babanovca"
+    ],
+    "en": [
+      "Parking in front of the building",
+      "Pets welcome",
+      "In the centre of Babanovac"
+    ],
+    "de": [
+      "Parkplatz direkt davor",
+      "Haustiere willkommen",
+      "Mitten in Babanovac"
+    ]
+  }
+}

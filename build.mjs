@@ -36,6 +36,14 @@ const REGIONS = {
   ] },
   bjelasnica: { figure: false, landmarks: [
     { key: "babinDo", lat: 43.7189, lon: 18.2840 }
+  ] },
+  vlasic: { figure: false, landmarks: [
+    { key: "babanovac", lat: 44.3080, lon: 17.5800 },
+    { key: "travnik", lat: 44.2264, lon: 17.6655 }
+  ] },
+  kupres: { figure: false, landmarks: [
+    { key: "kupresCentre", lat: 43.9906, lon: 17.2800 },
+    { key: "cajusa", lat: 43.9750, lon: 17.2890 }
   ] }
 };
 function km(a, b) {

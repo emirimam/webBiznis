@@ -1,0 +1,62 @@
+{
+  "slug": "kuca-cakar",
+  "name": "Kuća Čakar",
+  "demo": true,
+  "accent": "#5b6b3a",
+  "city": "Jahorina",
+  "region": "jahorina",
+  "address": "Šator, Jahorina",
+  "phone": "+381 63 723 0532",
+  "lat": 43.731,
+  "lon": 18.569,
+  "maxGuests": 8,
+  "amenities": [
+    "ski",
+    "fireplace",
+    "parking",
+    "wifi",
+    "kitchen",
+    "terrace",
+    "heating",
+    "family",
+    "view"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 17,
+  "text": {
+    "bs": {
+      "tagline": "Dvije jedinice na Jahorini, zamišljene za dvije porodice koje putuju zajedno.",
+      "description": "Kuća je podijeljena na dva dijela, svaki sa svojom kuhinjom, pa društvo može biti zajedno i opet imati mira. Kod staze Šator.",
+      "location": "Na Jahorini, u zoni Šator, nadomak centra i žičara."
+    },
+    "en": {
+      "tagline": "Two units on Jahorina, meant for two families travelling together.",
+      "description": "The house is split in two, each part with its own kitchen, so a group can be together and still have quiet. By the Šator slope.",
+      "location": "On Jahorina, in the Šator area, close to the centre and the lifts."
+    },
+    "de": {
+      "tagline": "Zwei Einheiten auf der Jahorina, gedacht für zwei Familien, die zusammen reisen.",
+      "description": "Das Haus ist zweigeteilt, jeder Teil mit eigener Küche, so bleibt die Gruppe zusammen und hat doch Ruhe. An der Piste Šator.",
+      "location": "Auf der Jahorina, im Bereich Šator, nahe Zentrum und Liften."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Dvije jedinice za dvije porodice",
+      "Kod staze Šator",
+      "Vlastita kuhinja po jedinici"
+    ],
+    "en": [
+      "Two units for two families",
+      "By the Šator slope",
+      "Own kitchen per unit"
+    ],
+    "de": [
+      "Zwei Einheiten für zwei Familien",
+      "An der Piste Šator",
+      "Eigene Küche pro Einheit"
+    ]
+  },
+  "approx": true
+}

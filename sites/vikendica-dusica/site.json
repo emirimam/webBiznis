@@ -1,0 +1,64 @@
+{
+  "slug": "vikendica-dusica",
+  "name": "Vikendica Dušica",
+  "demo": true,
+  "accent": "#6b4a2f",
+  "city": "Vlašić",
+  "region": "vlasic",
+  "address": "Vlašić",
+  "phone": "+387 62 070 510",
+  "lat": 44.308,
+  "lon": 17.58,
+  "maxGuests": 14,
+  "amenities": [
+    "garage",
+    "parking",
+    "wifi",
+    "kitchen",
+    "fireplace",
+    "terrace",
+    "balcony",
+    "heating",
+    "ski",
+    "family",
+    "view"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 7,
+  "text": {
+    "bs": {
+      "tagline": "Vikendica za do četrnaest gostiju, sa zastakljenom pećanom i garažom za dva auta.",
+      "description": "Šest odvojenih soba, jedna s hidromasažnom kadom. Zastakljena pećana s peći, ražnjem i gradelama, velika terasa i balkon. Skije i sanke su na raspolaganju, ljubimci dobrodošli.",
+      "location": "Na Vlašiću, dovoljno velika da primi dvije porodice ili veću grupu."
+    },
+    "en": {
+      "tagline": "Cottage for up to fourteen guests, with a glazed grill house and a two-car garage.",
+      "description": "Six separate rooms, one with a whirlpool bath. A glazed grill house with an oven, spit and grill, a large terrace and a balcony. Skis and sleds are provided, pets welcome.",
+      "location": "On Vlašić, big enough for two families or a larger group."
+    },
+    "de": {
+      "tagline": "Ferienhaus für bis zu vierzehn Gäste, mit verglastem Grillhaus und Garage für zwei Autos.",
+      "description": "Sechs separate Zimmer, eines mit Whirlpool. Verglastes Grillhaus mit Ofen, Spieß und Grill, große Terrasse und Balkon. Ski und Schlitten vorhanden, Haustiere willkommen.",
+      "location": "Auf dem Vlašić, groß genug für zwei Familien oder eine größere Gruppe."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Do 14 gostiju, šest soba",
+      "Zastakljena pećana s ražnjem",
+      "Garaža za dva auta"
+    ],
+    "en": [
+      "Up to 14 guests, six rooms",
+      "Glazed grill house with a spit",
+      "Garage for two cars"
+    ],
+    "de": [
+      "Bis 14 Gäste, sechs Zimmer",
+      "Verglastes Grillhaus mit Spieß",
+      "Garage für zwei Autos"
+    ]
+  },
+  "approx": true
+}

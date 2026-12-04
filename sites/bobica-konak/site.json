@@ -1,0 +1,61 @@
+{
+  "slug": "bobica-konak",
+  "name": "Bobića Konak",
+  "demo": true,
+  "accent": "#6b4a2f",
+  "city": "Lukomir",
+  "region": "bjelasnica",
+  "address": "Lukomir, Bjelašnica",
+  "phone": "+387 61 608 616",
+  "lat": 43.6633,
+  "lon": 18.1769,
+  "maxGuests": 10,
+  "amenities": [
+    "fireplace",
+    "kitchen",
+    "parking",
+    "heating",
+    "family",
+    "view",
+    "restaurant",
+    "towels"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 16,
+  "text": {
+    "bs": {
+      "tagline": "Konak u Lukomiru, najviše stalno naseljenom selu u Bosni i Hercegovini.",
+      "description": "Kamene kuće na oko 1.500 metara visine, nad kanjonom Rakitnice. Domaća hrana, mir i pogled kakav se ne da fotografisati s puta.",
+      "location": "U Lukomiru na Bjelašnici, na rubu kanjona Rakitnice."
+    },
+    "en": {
+      "tagline": "A konak in Lukomir, the highest permanently inhabited village in Bosnia and Herzegovina.",
+      "description": "Stone houses at around 1,500 m, above the Rakitnica canyon. Home cooking, quiet, and a view you cannot photograph from the road.",
+      "location": "In Lukomir on Bjelašnica, on the edge of the Rakitnica canyon."
+    },
+    "de": {
+      "tagline": "Konak in Lukomir, dem höchsten dauerhaft bewohnten Dorf in Bosnien und Herzegowina.",
+      "description": "Steinhäuser auf rund 1.500 m, über der Rakitnica-Schlucht. Hausmannskost, Ruhe und ein Blick, den man von der Straße nicht fotografieren kann.",
+      "location": "In Lukomir auf der Bjelašnica, am Rand der Rakitnica-Schlucht."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Na oko 1.500 m visine",
+      "Nad kanjonom Rakitnice",
+      "Kamene kuće i domaća hrana"
+    ],
+    "en": [
+      "At around 1,500 m",
+      "Above the Rakitnica canyon",
+      "Stone houses and home cooking"
+    ],
+    "de": [
+      "Auf rund 1.500 m",
+      "Über der Rakitnica-Schlucht",
+      "Steinhäuser und Hausmannskost"
+    ]
+  },
+  "approx": true
+}

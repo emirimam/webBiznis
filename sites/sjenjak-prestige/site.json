@@ -1,0 +1,64 @@
+{
+  "slug": "sjenjak-prestige",
+  "name": "Apartmani Sjenjak Prestige",
+  "demo": true,
+  "accent": "#3b5b8c",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Sjenjak, Tuzla",
+  "phone": "+387 61 333 222",
+  "lat": 44.534,
+  "lon": 18.69,
+  "maxGuests": 4,
+  "amenities": [
+    "parking",
+    "garage",
+    "wifi",
+    "ac",
+    "kitchen",
+    "washer",
+    "terrace",
+    "lift",
+    "heating",
+    "family",
+    "towels"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 11,
+  "text": {
+    "bs": {
+      "tagline": "Četiri jedinice na Sjenjaku, s parkingom, dvije garaže i velikom terasom.",
+      "description": "Apartmani za parove i porodice, s kuhinjom, klimom i mašinom za veš. Oko 1,7 km do centra Tuzle i 700 m do Panonskih jezera.",
+      "location": "Na Sjenjaku, u šetnji od Panonskih jezera i blizu centra."
+    },
+    "en": {
+      "tagline": "Four units in Sjenjak, with parking, two garages and a large terrace.",
+      "description": "Apartments for couples and families, with a kitchen, air conditioning and a washing machine. About 1.7 km to the centre of Tuzla and 700 m to the Pannonian lakes.",
+      "location": "In Sjenjak, a walk from the Pannonian lakes and close to the centre."
+    },
+    "de": {
+      "tagline": "Vier Einheiten in Sjenjak, mit Parkplatz, zwei Garagen und großer Terrasse.",
+      "description": "Apartments für Paare und Familien, mit Küche, Klimaanlage und Waschmaschine. Rund 1,7 km ins Zentrum von Tuzla und 700 m zu den Pannonischen Seen.",
+      "location": "In Sjenjak, einen Spaziergang von den Pannonischen Seen und nahe dem Zentrum."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Četiri jedinice",
+      "Parking i dvije garaže",
+      "700 m do Panonskih jezera"
+    ],
+    "en": [
+      "Four units",
+      "Parking and two garages",
+      "700 m to the Pannonian lakes"
+    ],
+    "de": [
+      "Vier Einheiten",
+      "Parkplatz und zwei Garagen",
+      "700 m zu den Pannonischen Seen"
+    ]
+  },
+  "approx": true
+}

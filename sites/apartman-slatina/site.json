@@ -1,0 +1,60 @@
+{
+  "slug": "apartman-slatina",
+  "name": "Apartman Slatina",
+  "demo": true,
+  "accent": "#2f6b5f",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Slatina, Tuzla",
+  "phone": "+387 61 282 633",
+  "lat": 44.539,
+  "lon": 18.681,
+  "maxGuests": 4,
+  "amenities": [
+    "wifi",
+    "ac",
+    "kitchen",
+    "washer",
+    "heating",
+    "towels",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 12,
+  "text": {
+    "bs": {
+      "tagline": "Apartman za dva do četiri gosta, pet minuta hoda od Panonskih jezera.",
+      "description": "Kuhinja, klima i mašina za veš, ležajevi za dva gosta i dodatna dva na razvlačenje. Centar Tuzle i Trg slobode su nadomak.",
+      "location": "U Slatini, pet minuta hoda do Panonskih slanih jezera."
+    },
+    "en": {
+      "tagline": "Apartment for two to four guests, a five-minute walk from the Pannonian lakes.",
+      "description": "Kitchen, air conditioning and a washing machine, beds for two plus two more on a sofa bed. Central Tuzla and Freedom Square are close by.",
+      "location": "In Slatina, a five-minute walk to the Pannonian salt lakes."
+    },
+    "de": {
+      "tagline": "Apartment für zwei bis vier Gäste, fünf Gehminuten von den Pannonischen Seen.",
+      "description": "Küche, Klimaanlage und Waschmaschine, Betten für zwei und zwei weitere auf dem Schlafsofa. Das Zentrum von Tuzla und der Freiheitsplatz sind nah.",
+      "location": "In Slatina, fünf Gehminuten zu den Pannonischen Salzseen."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "5 minuta do Panonskih jezera",
+      "2+2 gosta",
+      "Klima i mašina za veš"
+    ],
+    "en": [
+      "5 minutes to the Pannonian lakes",
+      "2+2 guests",
+      "Air conditioning and a washing machine"
+    ],
+    "de": [
+      "5 Minuten zu den Pannonischen Seen",
+      "2+2 Gäste",
+      "Klimaanlage und Waschmaschine"
+    ]
+  },
+  "approx": true
+}

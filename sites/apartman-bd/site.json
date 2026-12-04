@@ -1,0 +1,63 @@
+{
+  "slug": "apartman-bd",
+  "name": "Apartman B&D",
+  "demo": true,
+  "accent": "#6b4a2f",
+  "city": "Tuzla",
+  "region": "tuzla",
+  "address": "Stupine B8, Tuzla",
+  "phone": "+387 61 937 421",
+  "lat": 44.542,
+  "lon": 18.695,
+  "maxGuests": 4,
+  "amenities": [
+    "parking",
+    "wifi",
+    "ac",
+    "kitchen",
+    "washer",
+    "balcony",
+    "lift",
+    "heating",
+    "towels",
+    "family"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 13,
+  "text": {
+    "bs": {
+      "tagline": "Apartman na Stupinama, u zgradi s liftom i parkingom oko objekta.",
+      "description": "Kuhinja, klima, mašina za veš i balkon. Stupine su mirno naselje s prodavnicama i kafićima u krugu od par minuta, a do centra se stiže brzo.",
+      "location": "Na Stupinama, blizu Univerziteta u Tuzli i tržnog centra."
+    },
+    "en": {
+      "tagline": "Apartment in Stupine, in a building with a lift and parking around it.",
+      "description": "Kitchen, air conditioning, washing machine and a balcony. Stupine is a quiet neighbourhood with shops and cafes a couple of minutes away, and the centre is a short hop.",
+      "location": "In Stupine, near the University of Tuzla and the shopping centre."
+    },
+    "de": {
+      "tagline": "Apartment in Stupine, im Haus mit Aufzug und Parkplätzen rundherum.",
+      "description": "Küche, Klimaanlage, Waschmaschine und Balkon. Stupine ist ein ruhiges Viertel mit Geschäften und Cafes in zwei Minuten, das Zentrum ist schnell erreicht.",
+      "location": "In Stupine, nahe der Universität Tuzla und dem Einkaufszentrum."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "Zgrada s liftom",
+      "Parking oko objekta",
+      "Blizu Univerziteta"
+    ],
+    "en": [
+      "Building with a lift",
+      "Parking around the building",
+      "Near the University"
+    ],
+    "de": [
+      "Haus mit Aufzug",
+      "Parkplätze rundherum",
+      "Nahe der Universität"
+    ]
+  },
+  "approx": true
+}

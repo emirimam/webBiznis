@@ -1,0 +1,62 @@
+{
+  "slug": "bjelasnica-kod-staze",
+  "name": "Apartmani kod staze",
+  "demo": true,
+  "accent": "#4a5b6b",
+  "city": "Bjelašnica",
+  "region": "bjelasnica",
+  "address": "Babin Do, Bjelašnica",
+  "phone": "+387 61 257 471",
+  "lat": 43.719,
+  "lon": 18.2838,
+  "maxGuests": 6,
+  "amenities": [
+    "ski",
+    "parking",
+    "wifi",
+    "kitchen",
+    "balcony",
+    "heating",
+    "family",
+    "view",
+    "restaurant"
+  ],
+  "ical": [],
+  "photos": [],
+  "photoSet": 15,
+  "text": {
+    "bs": {
+      "tagline": "Apartmani tridesetak metara od staze u Babinom Dolu.",
+      "description": "Jedinice s kuhinjom i balkonom, za parove i porodice. Skije obučete pred vratima, a restoran je u istom krugu.",
+      "location": "U Babinom Dolu, uz samu stazu ski centra Bjelašnica."
+    },
+    "en": {
+      "tagline": "Apartments some thirty metres from the slope in Babin Do.",
+      "description": "Units with a kitchen and a balcony, for couples and families. You put your skis on at the door, and a restaurant is right there.",
+      "location": "In Babin Do, right beside the Bjelašnica ski centre slope."
+    },
+    "de": {
+      "tagline": "Apartments rund dreißig Meter von der Piste in Babin Do.",
+      "description": "Einheiten mit Küche und Balkon, für Paare und Familien. Die Ski schnallen Sie vor der Tür an, ein Restaurant ist gleich daneben.",
+      "location": "In Babin Do, direkt an der Piste des Skizentrums Bjelašnica."
+    }
+  },
+  "highlights": {
+    "bs": [
+      "30 m do staze",
+      "Ski-in, ski-out",
+      "Restoran u istom krugu"
+    ],
+    "en": [
+      "30 m to the slope",
+      "Ski-in, ski-out",
+      "A restaurant right there"
+    ],
+    "de": [
+      "30 m zur Piste",
+      "Ski-in, Ski-out",
+      "Restaurant gleich daneben"
+    ]
+  },
+  "approx": true
+}

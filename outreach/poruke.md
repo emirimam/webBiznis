@@ -380,3 +380,149 @@ Izvor broja: https://jahorina-etno.com/smjestaj/
 > Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
 >
 > Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+### Krug 3 · Vlašić, Kupres, Bjelašnica, Tuzla, Jahorina (6.–7.12.)
+
+#### Apartmani KiKi Vlašić · +387 61 700 015 · Vlašić
+Izvor broja: https://www.olx.ba/artikal/2297529/apartmani-kiki-vlasic/
+> Dobar dan!
+>
+> Javljam se zbog vaših apartmana KiKi na Vlašiću.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Apartman u samom srcu Babanovca, s osiguranim parkingom ispred objekta i dobrodošlicom za ljubimce, rijetko se nađe. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/kiki-vlasic
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Vikendica Dušica · +387 62 070 510 · Vlašić
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/vlašić/vikendica-dušica-o660
+> Dobar dan!
+>
+> Javljam se zbog vaše vikendice Dušica na Vlašiću.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Vikendica za četrnaest gostiju, sa zastakljenom pećanom i garažom za dva auta, zaslužuje i vlastitu stranicu. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/vikendica-dusica
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartmani Snježna kraljica · +387 61 816 131 · Vlašić
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/vlašić/apartmani-snježna-kraljica-vlašić-o667
+> Dobar dan!
+>
+> Javljam se zbog vaših apartmana Snježna kraljica u Babanovcu.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Dva apartmana na dvije etaže, svaki sa svojom terasom i gradelama, blizu staze u Babanovcu. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/snjezna-kraljica-vlasic
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman Aby · +387 61 961 504 · Bjelašnica
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/trnovo/apartman-aby--bjelašnica-o589
+> Dobar dan!
+>
+> Javljam se zbog vašeg apartmana Aby u Babinom Dolu.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Sto trideset kvadrata na dvije etaže, kamin i ostava za skije, a do glavne staze oko 250 metara. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-aby
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartmani M-Radoš · +387 63 908 154 · Kupres
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/kupres/apartmani-m-radoš-o591
+> Dobar dan!
+>
+> Javljam se zbog vaših apartmana M-Radoš u Kupresu.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Dvije odvojene jedinice s vlastitim parkingom, dvorištem i terasom su ono što grupe u Kupresu traže. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/m-rados-kupres
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartmani Sjenjak Prestige · +387 61 333 222 · Tuzla
+Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/apartmani-sjenjak-prestige-tuzla/
+> Dobar dan!
+>
+> Javljam se zbog vaših apartmana Sjenjak Prestige u Tuzli.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Četiri jedinice s parkingom i dvije garaže, a do Panonskih jezera sedamsto metara. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/sjenjak-prestige
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman Slatina · +387 61 282 633 · Tuzla
+Izvor broja: https://tztz.ba/ba/?page_id=19654
+> Dobar dan!
+>
+> Javljam se zbog vašeg apartmana Slatina u Tuzli.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Pet minuta hoda do Panonskih slanih jezera je ono što gosti u Tuzli prvo traže. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-slatina
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartman B&D · +387 61 937 421 · Tuzla
+Izvor broja: https://tztz.ba/ba/sobe-i-apartmani/
+> Dobar dan!
+>
+> Javljam se zbog vašeg apartmana B&D na Stupinama.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Apartman na Stupinama, u zgradi s liftom i parkingom oko objekta, nadomak Univerziteta. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/apartman-bd
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Vikendica Bjelašnica · +387 61 174 685 · Bjelašnica
+Izvor broja: https://olx.ba/artikal/45197082
+> Dobar dan!
+>
+> Javljam se zbog vaše vikendice na Bjelašnici.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Vikendica iz 2021. s kaminom, a do ski centra osam kilometara asfalta. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/vikendica-bjelasnica
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Apartmani kod staze · +387 61 257 471 · Bjelašnica
+Izvor broja: https://olx.ba/artikal/50734660
+> Dobar dan!
+>
+> Javljam se zbog vaših apartmana u Babinom Dolu.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Tridesetak metara od staze znači da gosti skije obuku pred vratima. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/bjelasnica-kod-staze
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Bobića Konak · +387 61 608 616 · Lukomir
+Izvor broja: https://mbv.ba/en/selo/lukomir-en/
+> Dobar dan!
+>
+> Javljam se zbog vašeg konaka u Lukomiru.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Lukomir je najviše stalno naseljeno selo u BiH, a takav pogled zaslužuje stranicu na kojoj se vidi. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/bobica-konak
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
+
+#### Kuća Čakar · +381 63 723 0532 · Jahorina
+Izvor broja: https://www.gdenaplaninu.com/sr/bosna-i-hercegovina/jahorina/kuća-čakar-o98
+> Dobar dan!
+>
+> Javljam se zbog vaše kuće Čakar na Jahorini.
+>
+> Ja sam Emir iz Udruženja mladih StartITi. Dvije jedinice za dvije porodice koje putuju zajedno, kod staze Šator. Napravio sam vam primjer stranice na kojoj vas gosti mogu rezervisati direktno, bez provizije: https://web.apartlino.com/kuca-cakar
+>
+> Na svakoj direktnoj rezervaciji uštedite 12–20% provizije koju uzimaju Booking i Airbnb.
+>
+> Ako vam se sviđa, dovršim je s vašim fotografijama. Prva tri vlasnika koja prihvate dobijaju izradu stranice besplatno.
